@@ -1,0 +1,242 @@
+[
+  {
+    "source": "culture-merz-ch21",
+    "target": "person-schwitters-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "event-mies-restructuring-ch21",
+    "target": "person-mies-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "event-mies-restructuring-ch21",
+    "target": "person-reich-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "event-new-frankfurt-ch21",
+    "target": "person-may-ernst-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "event-weimar-republic-1918-ch21",
+    "target": "idea-expressionist-election-posters-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "idea-bauhaus-no-architecture-dept-ch21",
+    "target": "work-sommerfeld-house-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "idea-burg-werkbund-idea-ch21",
+    "target": "institution-burg-halle-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "idea-glass-curtain-wing-ch21",
+    "target": "work-bauhaus-building-dessau-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "idea-hausmann-montage-mystique-ch21",
+    "target": "work-tatlin-at-home-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "idea-hohlwein-bourgeois-imagery-ch21",
+    "target": "person-hohlwein-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "idea-itten-contrast-theory-ch21",
+    "target": "idea-vorkurs-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "idea-kitchen-as-production-ch21",
+    "target": "work-frankfurt-kitchen-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "idea-kpm-modern-ceramics-ch21",
+    "target": "institution-kpm-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "idea-kpm-modern-ceramics-ch21",
+    "target": "person-petri-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "idea-kpm-modern-ceramics-ch21",
+    "target": "person-wildenhain-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "idea-new-typography-community-ch21",
+    "target": "person-burchartz-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "idea-new-typography-community-ch21",
+    "target": "person-canis-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "idea-postwar-crafts-turn-ch21",
+    "target": "institution-deutscher-werkbund-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "idea-publication-as-structure-ch21",
+    "target": "work-veshch-cover-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "idea-steel-furniture-market-ch21",
+    "target": "institution-tonet-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "idea-tree-frog-mass-motorization-ch21",
+    "target": "institution-opel-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "idea-vorkurs-ch21",
+    "target": "person-itten-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "institution-jena-glass-ch21",
+    "target": "work-sintrax-jug-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "institution-kpm-ch21",
+    "target": "person-petri-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "institution-kpm-ch21",
+    "target": "person-wildenhain-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "institution-malik-verlag-ch21",
+    "target": "person-heartfield-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "institution-opel-ch21",
+    "target": "work-opel-tree-frog-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "person-bayer-ch21",
+    "target": "work-bayer-catalogue-cover-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "person-breuer-ch21",
+    "target": "work-breuer-chair-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "person-burchartz-ch21",
+    "target": "person-canis-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "person-hohlwein-ch21",
+    "target": "work-hohlwein-german-summer-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "person-jucker-ch21",
+    "target": "person-wagenfeld-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "person-jucker-ch21",
+    "target": "work-wagenfeld-lamp-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "person-mies-ch21",
+    "target": "person-reich-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "person-otte-ch21",
+    "target": "work-otte-rug-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "person-petri-ch21",
+    "target": "person-wildenhain-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "person-schlemmer-ch21",
+    "target": "work-bauhaus-logo-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "person-schutte-lihotzky-ch21",
+    "target": "work-frankfurt-kitchen-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "person-wagenfeld-ch21",
+    "target": "work-wagenfeld-lamp-ch21",
+    "kind": "cocite",
+    "weight": 2
+  },
+  {
+    "source": "publication-veshch-ch21",
+    "target": "work-veshch-cover-ch21",
+    "kind": "cocite",
+    "weight": 2
+  }
+]

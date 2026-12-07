@@ -1,0 +1,3842 @@
+[
+  {
+    "id": "culture-bauhaus-brigade-ch21",
+    "title": "包豪斯旅（Bauhaus Brigade）",
+    "type": "culture",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\culture\\culture-bauhaus-brigade-ch21.md",
+    "sha256": "0a3bc2c2f78c050094495f074428319cb45eaa0ac67ad25233a2e7c9468bf7b4"
+  },
+  {
+    "id": "culture-merz-ch21",
+    "title": "墨茨（Merz）",
+    "type": "culture",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\culture\\culture-merz-ch21.md",
+    "sha256": "704269864892969ff0760b79f6b58d352f3f3d2777ac900bec24e292aca65f6b"
+  },
+  {
+    "id": "event-aiz-prague-exile-ch21",
+    "title": "AIZ 迁布拉格与被禁（1933—1939）",
+    "type": "event",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\event\\event-aiz-prague-exile-ch21.md",
+    "sha256": "193acb44a43173afc0fe094f06bdfeb9283262228745773bdecf9ceb32dc9e9f"
+  },
+  {
+    "id": "event-bauhaus-closure-1924-ch21",
+    "title": "1924 年魏玛包豪斯被关闭",
+    "type": "event",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\event\\event-bauhaus-closure-1924-ch21.md",
+    "sha256": "e56737587badee64aef532aa328f43b9796683305003d8454d6f03a19f2d9da1"
+  },
+  {
+    "id": "event-bauhaus-closure-final-ch21",
+    "title": "1932 年德绍闭校与 1933 年最终关闭",
+    "type": "event",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\event\\event-bauhaus-closure-final-ch21.md",
+    "sha256": "740247f165c596d3da2d18c846743020d32add0d08f35851a2c2645c6cd1c884"
+  },
+  {
+    "id": "event-bauhaus-exhibition-1923-ch21",
+    "title": "1923 年包豪斯展览",
+    "type": "event",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\event\\event-bauhaus-exhibition-1923-ch21.md",
+    "sha256": "e7e6cae2fb9f07999a384d6d97aa8bba1bc0ac9bd08c7e6c6faac0a477f80cfd"
+  },
+  {
+    "id": "event-bildjournalismus-exile-ch21",
+    "title": "德国图片报道的盛世与摄影记者流亡（1928—1933）",
+    "type": "event",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\event\\event-bildjournalismus-exile-ch21.md",
+    "sha256": "9303a4e6604e2aa807992edd7898473083b34edf37d3448af581de70b78f7a8c"
+  },
+  {
+    "id": "event-cologne-werkbund-1914-ch21",
+    "title": "1914年科隆博览会上的标准化之争",
+    "type": "event",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\event\\event-cologne-werkbund-1914-ch21.md",
+    "sha256": "4e837f0cc7275dd85b7d15a05a5864fa0d4665f8b19fa39c8bec8faf99a8988e"
+  },
+  {
+    "id": "event-dawes-plan-ch21",
+    "title": "道威斯计划（1924）",
+    "type": "event",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\event\\event-dawes-plan-ch21.md",
+    "sha256": "bb91b66680f99292cc855b2533df3cf10ecbc6c4e2d1d26d7c2e2c244737fe3e"
+  },
+  {
+    "id": "event-first-international-dada-fair-ch21",
+    "title": "第一国际达达展（1920）",
+    "type": "event",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\event\\event-first-international-dada-fair-ch21.md",
+    "sha256": "1f4e40806f257638eecf5ee7b14b98a28b1792bdebbf79378fd7718cdb1554c6"
+  },
+  {
+    "id": "event-form-ohne-ornament-ch21",
+    "title": "“无装饰的形式”（Form ohne Ornament）展",
+    "type": "event",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\event\\event-form-ohne-ornament-ch21.md",
+    "sha256": "4c1857711034bc041dcccb48342a5a100b25cc69aa16f2bcad5c5a20ed6b98d5"
+  },
+  {
+    "id": "event-gropius-resignation-1928-ch21",
+    "title": "格罗皮乌斯 1928 年辞职",
+    "type": "event",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\event\\event-gropius-resignation-1928-ch21.md",
+    "sha256": "6179b4c2b64860278f9fab7214ccf1852781353cb4ce7c0c9e436e621318611e"
+  },
+  {
+    "id": "event-meyer-directorship-ch21",
+    "title": "汉斯·迈耶接任包豪斯校长",
+    "type": "event",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\event\\event-meyer-directorship-ch21.md",
+    "sha256": "412e78d08bcff52e7fa247283ca779f61c9666854b5149bccdfc07eeb2af2753"
+  },
+  {
+    "id": "event-meyer-dismissal-ch21",
+    "title": "1930 年迈耶被要求辞职",
+    "type": "event",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\event\\event-meyer-dismissal-ch21.md",
+    "sha256": "926d7c1f368aa3ab1bbbbb65f11265074d594b0167fb31c8a088c01588a6040b"
+  },
+  {
+    "id": "event-mies-restructuring-ch21",
+    "title": "米斯对包豪斯的重组",
+    "type": "event",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\event\\event-mies-restructuring-ch21.md",
+    "sha256": "49b4305ee90cf9011094773f8a09d1d64db7c8900c30e8bf3cff9236ea1d3d6d"
+  },
+  {
+    "id": "event-moscow-exhibition-ch21",
+    "title": "莫斯科展（1930）",
+    "type": "event",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\event\\event-moscow-exhibition-ch21.md",
+    "sha256": "e227612e910c22c1690ed2e1c3502a22eea7e6476ea3ce89a62d90b2177dac8e"
+  },
+  {
+    "id": "event-nazi-blackletter-ch21",
+    "title": "1933 年纳粹以黑体取代国际现代主义",
+    "type": "event",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\event\\event-nazi-blackletter-ch21.md",
+    "sha256": "a87d3a8fd54881e85b7d1782980de25db2244ffca0153ca0a74d1251618404b2"
+  },
+  {
+    "id": "event-new-frankfurt-ch21",
+    "title": "“新法兰克福”（The New Frankfurt）",
+    "type": "event",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\event\\event-new-frankfurt-ch21.md",
+    "sha256": "ecb99741a4955ca7fdc71f1bffce6d1346b86ff99f7afbc5103a09b9353a6376"
+  },
+  {
+    "id": "event-new-frankfurt-expo-1921-ch21",
+    "title": "1921年新法兰克福博览会",
+    "type": "event",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\event\\event-new-frankfurt-expo-1921-ch21.md",
+    "sha256": "062673b234e60b2358227def1c0495362db04150824436918ad28f468a8af3ea"
+  },
+  {
+    "id": "event-people-apartment-ch21",
+    "title": "“人民公寓”（People's Apartment）展",
+    "type": "event",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\event\\event-people-apartment-ch21.md",
+    "sha256": "c2aa5a675ebff560c4a8dc1a3a51dca4e8bddef64976310ad1ae881cace5c2b9"
+  },
+  {
+    "id": "event-weimar-political-extremes-ch21",
+    "title": "魏玛共和国内部的左右两极",
+    "type": "event",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\event\\event-weimar-political-extremes-ch21.md",
+    "sha256": "a5aba9285cce57d689129a41a0140b5d80bf7eb1fb4b9b22b624d6416df95ee1"
+  },
+  {
+    "id": "event-weimar-republic-1918-ch21",
+    "title": "魏玛共和国的成立与制宪（1918—1919）",
+    "type": "event",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\event\\event-weimar-republic-1918-ch21.md",
+    "sha256": "8db3544c7087754dd654f512fb57d69fcbb06d8964c78972f654455e7a609fbd"
+  },
+  {
+    "id": "event-weissenhof-ch21",
+    "title": "魏森霍夫国际建筑展",
+    "type": "event",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\event\\event-weissenhof-ch21.md",
+    "sha256": "e83bde70a70d67ed58b5ca27d1173b87441157f1ca5ee6c71f58935f4534f394"
+  },
+  {
+    "id": "idea-abolish-titles-ch21",
+    "title": "取消职称以削弱教授光环",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-abolish-titles-ch21.md",
+    "sha256": "40694b9473f178ec0f7704f428cb41087db6d1a29b38947f899ae4eff5121425"
+  },
+  {
+    "id": "idea-aeg-design-decline-ch21",
+    "title": "大公司设计的战后衰退",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-aeg-design-decline-ch21.md",
+    "sha256": "fc57b7d5a5964f8e8d02e47135bb21ebd5e52db13dfabdaf14e88275fb562d16"
+  },
+  {
+    "id": "idea-artist-not-designer-training-ch21",
+    "title": "以艺术家身份受训，故态度开放",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-artist-not-designer-training-ch21.md",
+    "sha256": "7aaddf91de56f0aa8a9462e8ef52c0150698460c7bd12c3ec2e53dd362ce1cc3"
+  },
+  {
+    "id": "idea-bauhaus-alumni-halle-ch21",
+    "title": "包豪斯旧人进入哈雷的团队",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-bauhaus-alumni-halle-ch21.md",
+    "sha256": "8b76cbc5df7c7a55858679bdf30f82c65d0c7a8cf374a0b6f99e34d3b4dffd44"
+  },
+  {
+    "id": "idea-bauhaus-brain-drain-1928-ch21",
+    "title": "1928 年的骨干流失",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-bauhaus-brain-drain-1928-ch21.md",
+    "sha256": "c5195af4e98fd7b76d7791c37c66e8984e02267048d997547c12c5984b0e58fd"
+  },
+  {
+    "id": "idea-bauhaus-building-integration-ch21",
+    "title": "校舍的功能整合",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-bauhaus-building-integration-ch21.md",
+    "sha256": "012edaf3e3bcf58f73a1ab10334afe91229cdc2b4489824a1e0c77a754eba91a"
+  },
+  {
+    "id": "idea-bauhaus-lab-mass-production-ch21",
+    "title": "工作室即批量生产的实验室",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-bauhaus-lab-mass-production-ch21.md",
+    "sha256": "87d4c71e6f0635bfa385b7804cc7d1dae49be2ec5363c2ef8c68cdd9a17a3a2b"
+  },
+  {
+    "id": "idea-bauhaus-limited-scope-ch21",
+    "title": "包豪斯服务工业的范围有限",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-bauhaus-limited-scope-ch21.md",
+    "sha256": "bc47c9f3d84d2becb7278cf0afc2621daf6ae22177bf4e3c594e7d548b68dde7"
+  },
+  {
+    "id": "idea-bauhaus-manifesto-ch21",
+    "title": "包豪斯宣言：把手工业置于大建筑之下",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-bauhaus-manifesto-ch21.md",
+    "sha256": "f8511122a4853d5397eaf03d75b074a27657a37b146517f4ba20bf8df7c031c5"
+  },
+  {
+    "id": "idea-bauhaus-no-architecture-dept-ch21",
+    "title": "建筑系缺位与工作室协作",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-bauhaus-no-architecture-dept-ch21.md",
+    "sha256": "07b1696b8818b8f95efd7e9580dc729370c842778d51940eb181550d3645772a"
+  },
+  {
+    "id": "idea-bauhaus-sales-company-ch21",
+    "title": "以公司推广工业设计",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-bauhaus-sales-company-ch21.md",
+    "sha256": "2dc35ff20a58a60ab10837e171ed26ae66358732855145a616d1b4d61e43a5c2"
+  },
+  {
+    "id": "idea-bauhaus-too-global-ch21",
+    "title": "“过于全球化”的指控",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-bauhaus-too-global-ch21.md",
+    "sha256": "a5ccedcf381b110ec3d1649d0071bffbc27ed68ea989ca2677e9e73a5d8ab211"
+  },
+  {
+    "id": "idea-bauhaus-values-vs-nazis-ch21",
+    "title": "包豪斯价值与纳粹的对立",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-bauhaus-values-vs-nazis-ch21.md",
+    "sha256": "6e619f3092544a179d7c99605d1bfa1352fa16cb6805f3ad037495666d489afd"
+  },
+  {
+    "id": "idea-bayer-graphic-workshop-ch21",
+    "title": "绘画作坊改为现代设计工作室",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-bayer-graphic-workshop-ch21.md",
+    "sha256": "1cc2f77cb6f4be28500d02cbc8985b9f525023b965381f313f4de454273c2789"
+  },
+  {
+    "id": "idea-bayer-page-layout-ch21",
+    "title": "拜耳的简洁页面形式",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-bayer-page-layout-ch21.md",
+    "sha256": "948d56ccbc7400fd9709b3e2300b7b64cfb8e189f5c6e583f82dcd9f82c2a250"
+  },
+  {
+    "id": "idea-bewe-fictitious-ch21",
+    "title": "可能是虚构的“贝威”",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-bewe-fictitious-ch21.md",
+    "sha256": "6ad813bb7fc7d73c79221c1fa6e68ae340040a95b9fd694c55ff07ae9e8d2062"
+  },
+  {
+    "id": "idea-breyer-no-style-room-ch21",
+    "title": "布劳耶的“无风格”居室",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-breyer-no-style-room-ch21.md",
+    "sha256": "9af1da9bd849e2eb6d0b7587f2b49e907471c03a2bfd5043d3d683a3b585c407"
+  },
+  {
+    "id": "idea-buecherkreis-visual-identity-ch21",
+    "title": "以版式为廉价书建立视觉身份",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-buecherkreis-visual-identity-ch21.md",
+    "sha256": "699f3bcb40c250fe18ab532f88b95ce8105457950cfe387fee617ef6a36a2468"
+  },
+  {
+    "id": "idea-burg-werkbund-idea-ch21",
+    "title": "以工业原型工作室实现制造联盟理念",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-burg-werkbund-idea-ch21.md",
+    "sha256": "acc80c413a857fef392a4d5698b09e601a4f8f89ef91ece3580103bfc832f8e6"
+  },
+  {
+    "id": "idea-cantilever-principle-ch21",
+    "title": "悬臂结构",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-cantilever-principle-ch21.md",
+    "sha256": "4c860ce8110132c795ba9ca694efafe1ec865baed60d027233c68e498c5c95de"
+  },
+  {
+    "id": "idea-catalog-as-design-tool-ch21",
+    "title": "以目录推广现代家具",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-catalog-as-design-tool-ch21.md",
+    "sha256": "310ddb6fe2585af931203aed65dc8dddc9ac046ceb7960569e87eff970cffb85"
+  },
+  {
+    "id": "idea-cheap-housing-ideal-ch21",
+    "title": "为普罗大众设计廉价住宅",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-cheap-housing-ideal-ch21.md",
+    "sha256": "d9b1dcf4cfaee54761d0b445a741dacedc2edc6441db8c700958845dda0fabd7"
+  },
+  {
+    "id": "idea-city-identity-system-ch21",
+    "title": "城市整体环境设计",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-city-identity-system-ch21.md",
+    "sha256": "14a339bbb92b63d7ea1884a079cbafea71c1d0a2cde75854e97fc648b745d833"
+  },
+  {
+    "id": "idea-commercial-art-client-structure-ch21",
+    "title": "商业艺术的委托结构与城市中心",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-commercial-art-client-structure-ch21.md",
+    "sha256": "95faf5fc5a15fd929f91bfe29ab747e2270d1f61c83f0ff917ef9e99e6e5b18e"
+  },
+  {
+    "id": "idea-commercial-art-international-ch21",
+    "title": "商业艺术的国际身份由刊物赋予",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-commercial-art-international-ch21.md",
+    "sha256": "c6ccdde0afc26db07c68fdeaa1e269fcc2b88b23a41fc1f452b6420a98e49ba7"
+  },
+  {
+    "id": "idea-commercial-art-reception-limits-ch21",
+    "title": "德国商业艺术的接受限度",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-commercial-art-reception-limits-ch21.md",
+    "sha256": "283c4ac1a6420dfbb23c27f2fd69175126407fe5d4f7898ac54901b144b8ea8c"
+  },
+  {
+    "id": "idea-constructive-art-organizer-ch21",
+    "title": "“并非生活的修饰者，而是其组织者”",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-constructive-art-organizer-ch21.md",
+    "sha256": "6b370e011caac3eef6d3924d89d0dca959dbda74fdf6b2933f4e68549fddd4a7"
+  },
+  {
+    "id": "idea-craft-meets-graphic-design-ch21",
+    "title": "手工业者与图形设计的碰撞",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-craft-meets-graphic-design-ch21.md",
+    "sha256": "46ccf9b6a60266423c550a7a6e3dff34fe27e0749880eacdeb1be6f25cb0c28b"
+  },
+  {
+    "id": "idea-dada-attack-republic-ch21",
+    "title": "柏林达达：从反战艺术到攻击共和国",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-dada-attack-republic-ch21.md",
+    "sha256": "6fcf4398af164ba7510b0e93820d3ba03888e168f766cad173e1e6494e1f85bc"
+  },
+  {
+    "id": "idea-dada-constructivist-diffusion-ch21",
+    "title": "短暂活跃期与快速扩散",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-dada-constructivist-diffusion-ch21.md",
+    "sha256": "37f36d4125bf8bd278f26e847c062d0c20061146a0ef3d588157f9a20fb09ce3"
+  },
+  {
+    "id": "idea-dada-factions-ch21",
+    "title": "柏林达达内部的三条关注路线",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-dada-factions-ch21.md",
+    "sha256": "c187df1f43da35ddb069f1750a06d62b7951500bfeefe93f2eba7eb78a12c22c"
+  },
+  {
+    "id": "idea-dada-typography-ch21",
+    "title": "达达的字体手法：碎片、无意义音节与混合磅数",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-dada-typography-ch21.md",
+    "sha256": "353f758965eb04a84faaa62dac57e3754b3bc840d2e6481916917d6cf4041744"
+  },
+  {
+    "id": "idea-dessau-workshop-reduction-ch21",
+    "title": "德绍时期的工作室收缩",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-dessau-workshop-reduction-ch21.md",
+    "sha256": "d7efed72cfeb9d657c87ce71aaa65cf9d27f25f5969b9105afb172e1aae67e77"
+  },
+  {
+    "id": "idea-din-paper-sizes-ch21",
+    "title": "纸张尺寸的倍数制",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-din-paper-sizes-ch21.md",
+    "sha256": "e5139ad7fed7a0755439f815422bd2d32a4e2ce61a6c71091c4285a28611ad74"
+  },
+  {
+    "id": "idea-efficiency-housekeeping-ch21",
+    "title": "效率家政：比彻与弗雷德里克",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-efficiency-housekeeping-ch21.md",
+    "sha256": "4bcfe399362952af69e5df0d91b28a7255764d488d456c907fc1c949c646d5db"
+  },
+  {
+    "id": "idea-ehmcke-modern-conservative-ch21",
+    "title": "在传统与现代之间做商业设计",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-ehmcke-modern-conservative-ch21.md",
+    "sha256": "0945ebf791e154cc7eb7eae3287c03ba92cbbf7293cd614927d9172fc407f0f8"
+  },
+  {
+    "id": "idea-expressionist-election-posters-ch21",
+    "title": "委托表现主义画家绘制竞选海报",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-expressionist-election-posters-ch21.md",
+    "sha256": "3a8d1d047f639e67153c620f03ec932037508f6b5eeafada74ef252231338603"
+  },
+  {
+    "id": "idea-flat-roof-politics-ch21",
+    "title": "平顶被政治化",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-flat-roof-politics-ch21.md",
+    "sha256": "d7e97e53c0d4f78070beba74b318780e6aed334c84aa1cf736d185abca2fa7c8"
+  },
+  {
+    "id": "idea-form-master-double-track-ch21",
+    "title": "形式导师与工作室导师的双轨制",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-form-master-double-track-ch21.md",
+    "sha256": "7535b3333e6b406b07ce9c4aa7a3d68254cf99b9d2c16edafe9994bc4ff51551"
+  },
+  {
+    "id": "idea-front-organization-strategy-ch21",
+    "title": "前沿阵线式的宣传战略",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-front-organization-strategy-ch21.md",
+    "sha256": "f0237982a076988ce7a37bfdec5d6d5179ded8cbe0d4069407da4af0269749eb"
+  },
+  {
+    "id": "idea-furniture-test-sites-ch21",
+    "title": "家具的三个试用场",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-furniture-test-sites-ch21.md",
+    "sha256": "dfebbec25a4f0d153d0ed40c9c57283263c221028db61def03feacca7a24048c"
+  },
+  {
+    "id": "idea-german-auto-aristocratic-market-ch21",
+    "title": "德国汽车的贵族市场结构",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-german-auto-aristocratic-market-ch21.md",
+    "sha256": "d233b831ba4a9daf043d82383fb393193186910ea42b1fc14cce4c8eeb6b7961"
+  },
+  {
+    "id": "idea-german-auto-shakeout-ch21",
+    "title": "德国汽车业的集中化",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-german-auto-shakeout-ch21.md",
+    "sha256": "ae1035dbe4f960d4d3940ebf0528ed2355a184dad8bbaf4d5f668899d4d9a3d6"
+  },
+  {
+    "id": "idea-german-constructivism-ch21",
+    "title": "德国构成派：无德国人的客观性追求",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-german-constructivism-ch21.md",
+    "sha256": "06afbbad13f7322f07d6111b4f448c004ebdd124b62c708cddfbfaed36ebfa9f"
+  },
+  {
+    "id": "idea-glass-curtain-wing-ch21",
+    "title": "玻璃幕墙的工作室翼",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-glass-curtain-wing-ch21.md",
+    "sha256": "5582f1f53a17148f5dc8386852904bef1f1c08e2b3ce9d073cc6ec306da44ce5"
+  },
+  {
+    "id": "idea-glass-temple-scheerbart-ch21",
+    "title": "以史克尔巴特诗歌为原型的神秘主义玻璃圣殿",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-glass-temple-scheerbart-ch21.md",
+    "sha256": "112d4cdef9e7fcdcb6529cedf21647f50b9b8f74bc7421e0338875768614d26b"
+  },
+  {
+    "id": "idea-gropius-car-impact-misplaced-ch21",
+    "title": "车身设计的声誉错位",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-gropius-car-impact-misplaced-ch21.md",
+    "sha256": "5a6f62b9a36eb9a6039447f17c8632e225ad2efe9e8edc962fb6e084d43b003a"
+  },
+  {
+    "id": "idea-halle-jena-glass-ch21",
+    "title": "哈雷艺校与耶钠玻璃的合作",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-halle-jena-glass-ch21.md",
+    "sha256": "ecb511d8cd879f92d00384e17e0c3ee740738f58ae1b95ca9c465fd4f6d4f357"
+  },
+  {
+    "id": "idea-hausmann-montage-mystique-ch21",
+    "title": "豪斯曼蒙太奇的神秘主义倾向",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-hausmann-montage-mystique-ch21.md",
+    "sha256": "1e6a4beeb989ff932d376e99f4fc06ca910a1e6252bdaba4867ad7eb1240c2a0"
+  },
+  {
+    "id": "idea-hohlwein-bourgeois-imagery-ch21",
+    "title": "商业海报中的上流社会图像",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-hohlwein-bourgeois-imagery-ch21.md",
+    "sha256": "02e8a2edf5946a31bbd40552ed0827df82ffbf2641ae3ddc03c5e97621a5ab2c"
+  },
+  {
+    "id": "idea-hyperinflation-ch21",
+    "title": "赔款、通胀与道威斯计划下的经济重建",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-hyperinflation-ch21.md",
+    "sha256": "772c878946ce700605bcf766d5d9e991f82c19e13dd58e91910483993c7f053b"
+  },
+  {
+    "id": "idea-image-beyond-parties-ch21",
+    "title": "图像成为现代性的共同表征",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-image-beyond-parties-ch21.md",
+    "sha256": "b6ca60b3c685b3de5b5247cb7a463b37898344b8a29185ebf9b4f9a6c5503500"
+  },
+  {
+    "id": "idea-itten-contrast-theory-ch21",
+    "title": "伊顿的对比理论",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-itten-contrast-theory-ch21.md",
+    "sha256": "ea0e08ee296790c041f2001786509952963eaa3c49f117544de2df92254d46c5"
+  },
+  {
+    "id": "idea-itten-school-curriculum-ch21",
+    "title": "伊顿学校的基础课移植",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-itten-school-curriculum-ch21.md",
+    "sha256": "303f5b5e5f39baab7886e31401a746e39754cf708adc8fc1930a14f4a7d7d0c7"
+  },
+  {
+    "id": "idea-kitchen-as-production-ch21",
+    "title": "厨房作为“生产工作”的空间",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-kitchen-as-production-ch21.md",
+    "sha256": "81ee79966a0cc3d8e909bde02b55c7bf0ab50f3d32a3b48c80966872131af16f"
+  },
+  {
+    "id": "idea-kpd-visual-constraint-ch21",
+    "title": "德共对前卫版式的约束",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-kpd-visual-constraint-ch21.md",
+    "sha256": "b78b9cbb4144b468650fd1d76ff05ab979df0ac3179f537c12e2c48edf11a9ff"
+  },
+  {
+    "id": "idea-kpm-modern-ceramics-ch21",
+    "title": "KPM 成为现代陶瓷的引领者",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-kpm-modern-ceramics-ch21.md",
+    "sha256": "46b8ee7d8fdc2610df28b8c7aec4c8b44978801bcc972819721f34b0ddc3db06"
+  },
+  {
+    "id": "idea-left-design-dada-origin-ch21",
+    "title": "左翼图像设计始于达达",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-left-design-dada-origin-ch21.md",
+    "sha256": "22b7b1d26aadc0bf59d2447ffde5f21ae9a76baa13b2dbc3e7cb23b3a33d75fb"
+  },
+  {
+    "id": "idea-letter-as-constructive-element-ch21",
+    "title": "字母与抽象形态等价",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-letter-as-constructive-element-ch21.md",
+    "sha256": "4d04d21b34b7bd1f2057e42aa2b88e448fca1dcd5cf02292e3889ff23f6a9ca8"
+  },
+  {
+    "id": "idea-lorant-photo-narrative-ch21",
+    "title": "以并置组织照片叙述",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-lorant-photo-narrative-ch21.md",
+    "sha256": "956ccf6086a36d16db94add6f0dc1a4ac7763a72ffaa51b377bc7a52e2442099"
+  },
+  {
+    "id": "idea-lowercase-efficiency-ch21",
+    "title": "小写字母的效率论",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-lowercase-efficiency-ch21.md",
+    "sha256": "e2a104ae7819b85d9449c35453d0272f23b605784f55f34542e9e224e974cebb"
+  },
+  {
+    "id": "idea-merz-advertising-new-thought-ch21",
+    "title": "墨茨的广告主张：引入全新思想",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-merz-advertising-new-thought-ch21.md",
+    "sha256": "9366edde046f861d658cab4d0d1d1e27b0fdc186e51db624b1ee700f4e3067f6"
+  },
+  {
+    "id": "idea-metal-lamp-form-principle-ch21",
+    "title": "金属灯具的简洁无装饰原则",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-metal-lamp-form-principle-ch21.md",
+    "sha256": "fee53994c05b6feed021d3b765e99c1093c7d20ace84d7d86aec4a3db534b967"
+  },
+  {
+    "id": "idea-meyer-contributions-ch21",
+    "title": "迈耶的三项实事",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-meyer-contributions-ch21.md",
+    "sha256": "950048eb4952be9f6f489c2d8f61f9c6a68af4cb7318f382fe4ca26c50297b3a"
+  },
+  {
+    "id": "idea-meyer-social-housing-ch21",
+    "title": "从社会与经济角度造房",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-meyer-social-housing-ch21.md",
+    "sha256": "8335c49b513a444e35748a39a8b0052a0d326bb3bb800c2ede013d4343320654"
+  },
+  {
+    "id": "idea-mies-anti-cheap-wood-ch21",
+    "title": "米斯对廉价木家具的反感",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-mies-anti-cheap-wood-ch21.md",
+    "sha256": "efbd805bc589f3cff9e9973d52f1caffb9fec519ec63e06cc64576bfb1156ed5"
+  },
+  {
+    "id": "idea-mies-single-family-house-ch21",
+    "title": "米斯时期的独户住宅取向",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-mies-single-family-house-ch21.md",
+    "sha256": "7e01f87c30794e46b1e80cfd5ed581fdebc15e02c303b387254ba57f30a6115c"
+  },
+  {
+    "id": "idea-modern-traditional-conflict-ch21",
+    "title": "现代与传统的冲突与理性设计的展示窗口",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-modern-traditional-conflict-ch21.md",
+    "sha256": "2f0c87abb795ce5d73f5529bc991fbd89ac5c2720761bfd3e1bcc6df8e89d80b"
+  },
+  {
+    "id": "idea-modular-cabinet-ch21",
+    "title": "可叠加的标准化橱柜",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-modular-cabinet-ch21.md",
+    "sha256": "2101d55029f1b54f026594afdf8765be5c574a027bd74a806e46dea601e268e4"
+  },
+  {
+    "id": "idea-modular-children-furniture-ch21",
+    "title": "模块化儿童家具系统",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-modular-children-furniture-ch21.md",
+    "sha256": "0990f2627d2bd4f37e4b3e5cf15f9c6a03e593015c518b7b11ab93723e601262"
+  },
+  {
+    "id": "idea-modular-type-impractical-ch21",
+    "title": "模块字体的应用缺陷",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-modular-type-impractical-ch21.md",
+    "sha256": "35f4ee48e8f848982edd1b7fad204a3b30fe057449db98a81cd7d342cda4b3e5"
+  },
+  {
+    "id": "idea-moholy-industrial-turn-ch21",
+    "title": "包豪斯转向工业产品蓝本",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-moholy-industrial-turn-ch21.md",
+    "sha256": "d79ae03f3872de505a534053a8c57cdaadc0920c1fdf85ca4bdb5b58bf4dca6c"
+  },
+  {
+    "id": "idea-moholy-simple-functional-ch21",
+    "title": "金属工作室的简约功能性样式",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-moholy-simple-functional-ch21.md",
+    "sha256": "3309893d5f605d929627e8c9fd0ae8ec10cc70e2f88ee4fd8f03a5154ec6c9e1"
+  },
+  {
+    "id": "idea-montage-as-protest-ch21",
+    "title": "蒙太奇：以重排图像赋予截然相反的含义",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-montage-as-protest-ch21.md",
+    "sha256": "5cef94f926c337e01808b9646fd00ba5ec37802b575176a066abc57e8bb482ca"
+  },
+  {
+    "id": "idea-montage-cover-documentary-ch21",
+    "title": "蒙太奇封面为何有效",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-montage-cover-documentary-ch21.md",
+    "sha256": "d0dfb9a1157cd654eb4bb21b333f45e186af96bd6ffc5008502b87de8a4c52d6"
+  },
+  {
+    "id": "idea-multi-directional-reading-ch21",
+    "title": "多向阅读的版式",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-multi-directional-reading-ch21.md",
+    "sha256": "b45f7da5d04e2c1f474033bbd767638757d93f3956c0e348d1aba1f09d49666e"
+  },
+  {
+    "id": "idea-nazi-new-typography-leftist-ch21",
+    "title": "新版式被定性为“左翼国际主义”",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-nazi-new-typography-leftist-ch21.md",
+    "sha256": "39117b0fa767122e9901521534a32ffed531a8af28fb9401e9f23786ac5a8b5b"
+  },
+  {
+    "id": "idea-neue-sachlichkeit-ch21",
+    "title": "新写实主义（Neue Sachlichkeit）",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-neue-sachlichkeit-ch21.md",
+    "sha256": "a004db3380415f95ecb4f9303717210688b255eeb32fa8233a99ef4a3589c3ac"
+  },
+  {
+    "id": "idea-new-frankfurt-modular-ch21",
+    "title": "以模块化构件削减技术成本",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-new-frankfurt-modular-ch21.md",
+    "sha256": "e1b2810a9f7a99885a36c0fd6caaca5bb00d84d36a6cef653396373305866860"
+  },
+  {
+    "id": "idea-new-page-layout-ch21",
+    "title": "从商业美术中剥离出的新版式结构",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-new-page-layout-ch21.md",
+    "sha256": "0f7e3ebd262cc851d36d980e9833fa231135247fce21ef36623eee860108b4d9"
+  },
+  {
+    "id": "idea-new-typography-ch21",
+    "title": "《新版式》（The New Typography）",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-new-typography-ch21.md",
+    "sha256": "3d74e1737fd9a65f36a3188fa1052a8da5858d0b5a86896c43ec1993f13bf469"
+  },
+  {
+    "id": "idea-new-typography-community-ch21",
+    "title": "“新版式”的设计师共同体",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-new-typography-community-ch21.md",
+    "sha256": "93519b94b5695bcfffb322e82d85e3d74c3bd5838ef3491ee5c513d938e91b21"
+  },
+  {
+    "id": "idea-new-typography-contradiction-ch21",
+    "title": "“新版式”的实践落差",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-new-typography-contradiction-ch21.md",
+    "sha256": "c139563e7411f1db24f5e677c4646dfb401892ee9b31a4402c62db94ef68df55"
+  },
+  {
+    "id": "idea-new-typography-vs-commercial-ch21",
+    "title": "新版式对商业美术的挑战",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-new-typography-vs-commercial-ch21.md",
+    "sha256": "ccb50ee922a4d0c25475db46cb2f52ef83880f0ddc53caca66215ce57408ca4e"
+  },
+  {
+    "id": "idea-order-and-play-ch21",
+    "title": "秩序与童趣的混合",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-order-and-play-ch21.md",
+    "sha256": "ec286d7ceb55768279e91a16378ad50f3d18f32af43609e30dbc1fff0489b79b"
+  },
+  {
+    "id": "idea-photo-magazine-industry-ch21",
+    "title": "摄影杂志与图像编辑职业",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-photo-magazine-industry-ch21.md",
+    "sha256": "5a0f28f78125740ac343dd4843d5e8e1d5b818ebc5aab4d31ca5cd1a154572ec"
+  },
+  {
+    "id": "idea-photo-story-necessity-ch21",
+    "title": "图片故事作为周刊的存在理由",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-photo-story-necessity-ch21.md",
+    "sha256": "21d061c00c590074dc4b7379175f0b2da89e46956f2c2d73915b431ca3d8d570"
+  },
+  {
+    "id": "idea-photography-core-of-poster-ch21",
+    "title": "“摄影是新海报艺术的核心”",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-photography-core-of-poster-ch21.md",
+    "sha256": "dc44e75ffffdd3fae32c48640f02be1375bdf3819b7bc6601e33b0455a842fe4"
+  },
+  {
+    "id": "idea-postwar-crafts-turn-ch21",
+    "title": "战后制造联盟内部的手工生产转向",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-postwar-crafts-turn-ch21.md",
+    "sha256": "1476bc8296405c255a4503ed8fa8edf38f60a8db835faf55aab7d5bd7cf3a596"
+  },
+  {
+    "id": "idea-publication-as-structure-ch21",
+    "title": "出版物设计即精密结构",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-publication-as-structure-ch21.md",
+    "sha256": "89f752cafb55111be5040aa9134c556c4be923487340faa4b162069d9c4f9b0d"
+  },
+  {
+    "id": "idea-rationalization-ch21",
+    "title": "合理化（Rationalisierung）",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-rationalization-ch21.md",
+    "sha256": "e8d82b94735c3b3d1bcd903a5606e3d8ad5ec04738704e7fda19022f43fa72d1"
+  },
+  {
+    "id": "idea-riemann-werkbund-link-ch21",
+    "title": "黎曼学校与制造联盟的联系",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-riemann-werkbund-link-ch21.md",
+    "sha256": "28a6325098a506e2d054d4e5aa436359c9b66fd0f9d88575c31ead154617fc09"
+  },
+  {
+    "id": "idea-riemann-window-display-ch21",
+    "title": "橱窗展示作为专业",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-riemann-window-display-ch21.md",
+    "sha256": "f7309d56bd5976fd7d8c1dec5dae7376eb2e5619eecc989cc9450f9ab59c214c"
+  },
+  {
+    "id": "idea-rietveld-line-structure-ch21",
+    "title": "里特维尔德式线形结构",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-rietveld-line-structure-ch21.md",
+    "sha256": "ac460a07b60db4f4408fa6dd3cf5464f4f977d5823ed2555d86c0bba4f9f3eba"
+  },
+  {
+    "id": "idea-sachplakat-as-technique-ch21",
+    "title": "“海报风”从主张降为技术",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-sachplakat-as-technique-ch21.md",
+    "sha256": "6dd94a111162b5de3dec3951e36d8508f5d84a885cfb01d44019212a7a824064"
+  },
+  {
+    "id": "idea-scheper-wall-treatment-ch21",
+    "title": "舍佩尔的墙面色彩与墙饰",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-scheper-wall-treatment-ch21.md",
+    "sha256": "9a24b1428eb0ad254ded1a6968a25b1b9008d3cf0b01080b29de1dace510ffb5"
+  },
+  {
+    "id": "idea-schneck-standardization-kitsch-ch21",
+    "title": "施内克：全盘标准化即媚俗",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-schneck-standardization-kitsch-ch21.md",
+    "sha256": "33a3e2b58bb3b095188b43050048bf725659a96f6eb91d845654cd1e07e27394"
+  },
+  {
+    "id": "idea-ship-kitchen-form-ch21",
+    "title": "船上厨房的形式借用",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-ship-kitchen-form-ch21.md",
+    "sha256": "487a4287e15f99f6a5e7497fbcb6d3fdcbb9c3d891b906a66e5fbc263770abdf"
+  },
+  {
+    "id": "idea-small-camera-photojournalism-ch21",
+    "title": "小型相机造就画报摄影记者",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-small-camera-photojournalism-ch21.md",
+    "sha256": "0fa51b83c4b83c57d1a9c5234541407cf6da612e5ae2ed96861f22f3ece0d810"
+  },
+  {
+    "id": "idea-socialist-cathedral-ch21",
+    "title": "社会主义大教堂",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-socialist-cathedral-ch21.md",
+    "sha256": "f2867a22efbb799fd2067a66b57a0f378e37949acb14444da3f2615c70ea2a56"
+  },
+  {
+    "id": "idea-stam-first-cantilever-ch21",
+    "title": "第一把悬臂椅的归属",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-stam-first-cantilever-ch21.md",
+    "sha256": "79d83a855521cfac0a64ce1262dc8c1974ac0397dd396552e4067c0ec6cd50bf"
+  },
+  {
+    "id": "idea-steel-chair-overflow-ch21",
+    "title": "钢管椅的泛滥与停产",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-steel-chair-overflow-ch21.md",
+    "sha256": "3a50bbad7bca94369e550047dead7e331af40b5f0f81077a8799d3cf3dc1bfdf"
+  },
+  {
+    "id": "idea-steel-furniture-market-ch21",
+    "title": "钢管家具的市场化路径",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-steel-furniture-market-ch21.md",
+    "sha256": "33717e2be5114f23a64dc5ad1206d966ccdcd7c38132bbc1c04eba8ad6af40cc"
+  },
+  {
+    "id": "idea-streamline-from-aviation-ch21",
+    "title": "流线型源自航空",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-streamline-from-aviation-ch21.md",
+    "sha256": "4c7ea998dd7c62a067383588d9495b8ca93291dcc80de79dd2091dccf2b64585"
+  },
+  {
+    "id": "idea-stuttgart-school-ch21",
+    "title": "“斯图加特学校”的版式主张",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-stuttgart-school-ch21.md",
+    "sha256": "e7f49b780f4d3c7015124e55cf6e35597c69db2750aaf410e5cf3104afc63bac"
+  },
+  {
+    "id": "idea-taylorism-ch21",
+    "title": "泰勒科学生产观成为各派的共同理论依托",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-taylorism-ch21.md",
+    "sha256": "5b4696f59b895a0754684713694507c5f3c14a6550f47ded828d92e09ebf3578"
+  },
+  {
+    "id": "idea-textile-industry-link-ch21",
+    "title": "纺织工作室与产业的直接对接",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-textile-industry-link-ch21.md",
+    "sha256": "6a36c35075dbbb357c1d78aef9dcd197f9c09dbeba931802bbaeac9bed3b4730"
+  },
+  {
+    "id": "idea-tonet-standardization-ch21",
+    "title": "以标准化生产降低钢管家具售价",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-tonet-standardization-ch21.md",
+    "sha256": "835fd7ec05bb6cf10334803395e44836b8b205243c309ad1290b2cd2bfd5e3c3"
+  },
+  {
+    "id": "idea-topography-of-typography-ch21",
+    "title": "《版式形貌》（Topography of Typography）",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-topography-of-typography-ch21.md",
+    "sha256": "30cf4a9b95c6bab01fe88fd0a0457bc980508ea4e08336ec29597a0f388bffa8"
+  },
+  {
+    "id": "idea-tree-frog-mass-motorization-ch21",
+    "title": "德国大众汽车的开端",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-tree-frog-mass-motorization-ch21.md",
+    "sha256": "a1ea087bf646e984ea3ba0d733308ae856e92c5d32bc1dd943b00d5af599f10c"
+  },
+  {
+    "id": "idea-tschichold-1925-ch21",
+    "title": "奇肖尔德调整的“新版式”",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-tschichold-1925-ch21.md",
+    "sha256": "2f772ae9f7a226c72c86e021ea42811265569c9409cfc8318298b3f0a6db020e"
+  },
+  {
+    "id": "idea-tschichold-ten-rules-ch21",
+    "title": "奇肖尔德的十项排版准则",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-tschichold-ten-rules-ch21.md",
+    "sha256": "72af39b2772c541eec6f4bec85928c088982e5d7d902901db80d25377f906e34"
+  },
+  {
+    "id": "idea-two-directions-weissenhof-ch21",
+    "title": "魏玛家具的两个方向",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-two-directions-weissenhof-ch21.md",
+    "sha256": "3b89020025f0b76695158731ed64de5a9f72e6674a75f74a2b4595fd34f9456a"
+  },
+  {
+    "id": "idea-typeface-racial-naming-ch21",
+    "title": "粗黑字体的种族化命名",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-typeface-racial-naming-ch21.md",
+    "sha256": "6251846d7f40ff7f01db08e3a80ce4ae1d50b5c8a8e9797000f3cdf4cadd3087"
+  },
+  {
+    "id": "idea-typographic-economy-ch21",
+    "title": "印刷经济与版式表达",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-typographic-economy-ch21.md",
+    "sha256": "d19c0d93eff0683a757b594dbdcbc92b7558756aa61f226463d97d230353b64e"
+  },
+  {
+    "id": "idea-universal-alphabet-limits-ch21",
+    "title": "通用字母表的系统性缺陷",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-universal-alphabet-limits-ch21.md",
+    "sha256": "f9239e319cd318cbc0c1d60baa8db28c3769ded5dd25a0610396bf195c6212d8"
+  },
+  {
+    "id": "idea-vorkurs-ch21",
+    "title": "基础课（Vorkurs）",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-vorkurs-ch21.md",
+    "sha256": "fa2bee7b5b2c79cd42fde6665fc53d38d86d1e3eca7d068d6faa9fd105bc145e"
+  },
+  {
+    "id": "idea-wassily-bicycle-handlebar-ch21",
+    "title": "钢管家具的自行车来源",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-wassily-bicycle-handlebar-ch21.md",
+    "sha256": "3b8a24b0c9084c4cbe5d64a1d26421b6fd40d3842aefa102f42318ef53bb54d5"
+  },
+  {
+    "id": "idea-weimar-press-volume-ch21",
+    "title": "魏玛报刊与画报的规模优势",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-weimar-press-volume-ch21.md",
+    "sha256": "b16a59e891b9ccb68e3e3bca68a0ce27f6c3aef137c18d8a6dd7d0e5bf0dd38d"
+  },
+  {
+    "id": "idea-weimar-visual-landscape-ch21",
+    "title": "魏玛广告与传播的多样格局",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-weimar-visual-landscape-ch21.md",
+    "sha256": "6b7175e23bed1de741c09f827514e7659bf6dd71b588b0098d085715a11500bc"
+  },
+  {
+    "id": "idea-weissenhof-no-social-agenda-ch21",
+    "title": "魏森霍夫没有社会议程",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-weissenhof-no-social-agenda-ch21.md",
+    "sha256": "aa7a84b0f676e3841d3465d22e073c173c92c1fe634ad05ae217e0867f55bb82"
+  },
+  {
+    "id": "idea-werkbund-standardization-fail-ch21",
+    "title": "优质设计推广的失败",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-werkbund-standardization-fail-ch21.md",
+    "sha256": "dfb1daa81d0164d28e8e9090bbf23de878ff5d8bf4e4b1ec6efe6af2da744c1b"
+  },
+  {
+    "id": "idea-workshop-tension-ch21",
+    "title": "两种背景造成的紧张",
+    "type": "idea",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\idea\\idea-workshop-tension-ch21.md",
+    "sha256": "d38807eb7cc13083e285ef0b671532fd90c34e763b8967e00fef4eb531f0e38a"
+  },
+  {
+    "id": "institution-adler-ch21",
+    "title": "阿德勒公司（Adler）",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-adler-ch21.md",
+    "sha256": "d7b8dc3f71d92248b0490643dec18015ef93e4df59d0b4cd79222cca616cd296"
+  },
+  {
+    "id": "institution-arbeitsrat-ch21",
+    "title": "艺术委员会（Arbeitsrat für Kunst）",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-arbeitsrat-ch21.md",
+    "sha256": "9c1290c16b564e791c6b465984dae2309e875eca0a08c1da11eae65c0643d3ac"
+  },
+  {
+    "id": "institution-arzberg-ch21",
+    "title": "阿茨贝格（Arzberg）",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-arzberg-ch21.md",
+    "sha256": "6ed137b81ffbffa4c22fdce1f66a48ad7005e5089e48980957c007b58b26df3d"
+  },
+  {
+    "id": "institution-audi-ch21",
+    "title": "奥迪（Audi）",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-audi-ch21.md",
+    "sha256": "60f1f501fd791b20913e5b93412f66e581a66e84fb83a248eda1c55eda87c1ff"
+  },
+  {
+    "id": "institution-bauhaus-weimar-ch21",
+    "title": "魏玛包豪斯（Staatliches Bauhaus in Weimar）",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-bauhaus-weimar-ch21.md",
+    "sha256": "cbf18d1b99effb6acf0dedf575aa22fe23b1d7e7c9deb497c33f522f14b4e92a"
+  },
+  {
+    "id": "institution-bdg-ch21",
+    "title": "德国广告艺术协会（Bund der Deutschen Gebrauchsgraphiker）",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-bdg-ch21.md",
+    "sha256": "e373a2da6b8ff9f326cdf19c2f0188559ee2524dc66ae7de3b20ea1094d112ae"
+  },
+  {
+    "id": "institution-bmw-ch21",
+    "title": "宝马（BMW）",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-bmw-ch21.md",
+    "sha256": "1354c7dca364aa353b5f1032aa9cf58275fc333600430425fd77a54e1661246b"
+  },
+  {
+    "id": "institution-buderus-ch21",
+    "title": "雨果·博世公司（Buderus）",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-buderus-ch21.md",
+    "sha256": "6cc15c6288840a89ffc911f9cab61d6d797e5bb50a895cd5fa96bbb88ff091a5"
+  },
+  {
+    "id": "institution-buechergilde-ch21",
+    "title": "古腾堡读书俱乐部与图书行会",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-buechergilde-ch21.md",
+    "sha256": "887dc8666d8a283e65ad83342dfefca9e43575be4c852cbacc8519466db35bf4"
+  },
+  {
+    "id": "institution-burg-halle-ch21",
+    "title": "哈雷艺术和设计学院（Burg Giebichenstein）",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-burg-halle-ch21.md",
+    "sha256": "b00cc7d791d8efed1f3eca44b866cf40452042d310ffd70cec8dfe516dfe2a53"
+  },
+  {
+    "id": "institution-dada-club-ch21",
+    "title": "达达俱乐部（Club Dada）",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-dada-club-ch21.md",
+    "sha256": "2152f6f4162d7113bb1acb96320eb4ff2f5dc39a124d52bb44ad06753f6051e9"
+  },
+  {
+    "id": "institution-deutscher-werkbund-ch21",
+    "title": "德意志制造联盟（Deutscher Werkbund）",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-deutscher-werkbund-ch21.md",
+    "sha256": "b6ceb7e79a56f9565759586a38cd521370e0c6728c79b53bd7c02e938a668555"
+  },
+  {
+    "id": "institution-dna-ch21",
+    "title": "德国标准委员会（Ausschuss für wirtschaftliche Fertigung）",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-dna-ch21.md",
+    "sha256": "57034f27add1ed948f98b7e3e5a675766702d3d85a492e265046f4940c0cb7d3"
+  },
+  {
+    "id": "institution-folkwang-ch21",
+    "title": "艾森福克旺工艺美术学校",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-folkwang-ch21.md",
+    "sha256": "b5527b1efaebfe55adc6f5a77b5284f5d5698c60a7a457543176b515231dac3a"
+  },
+  {
+    "id": "institution-gehag-ch21",
+    "title": "社会主义建筑组织（GEHAG）",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-gehag-ch21.md",
+    "sha256": "0483e663eeb825f9c1c13ec72e34e7f35991634dffade6c200c8b1e023574111"
+  },
+  {
+    "id": "institution-gunther-wagner-ch21",
+    "title": "古勒万纳（Günther Wagner）",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-gunther-wagner-ch21.md",
+    "sha256": "3c30d5244b1509ba32d03f1c9c624f2e04737318382708eebdef157228c8d3a0"
+  },
+  {
+    "id": "institution-hausrat-ch21",
+    "title": "豪斯特（Hausrat）",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-hausrat-ch21.md",
+    "sha256": "4e190b12cabcc785b7f8020bd2a4ffcf2f8903cc871dd5977fea930ab388e85c"
+  },
+  {
+    "id": "institution-hellerau-workshops-ch21",
+    "title": "海勒劳德国艺术与手工工坊（German Workshops for Arts and Crafts）",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-hellerau-workshops-ch21.md",
+    "sha256": "b4eae6f0895310da30b08fb69f8d8ba87357c006e8190d30dd8b04bbd42c281a"
+  },
+  {
+    "id": "institution-horch-ch21",
+    "title": "霍希公司（Horch）",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-horch-ch21.md",
+    "sha256": "57da7c49018686e5b0c4f1a50b004f4a962cc255bb52747ab04b1d2ae063e98c"
+  },
+  {
+    "id": "institution-ig-farben-ch21",
+    "title": "I. G. 法尔本（I.G. Farben）",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-ig-farben-ch21.md",
+    "sha256": "a1f4958a118788ee1904fc44ad3b3753ba0c534be2dc08995623eb5d22d4c72a"
+  },
+  {
+    "id": "institution-internationale-arbeiterhilfe-ch21",
+    "title": "国际工人救济组织",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-internationale-arbeiterhilfe-ch21.md",
+    "sha256": "cb75b92ff50c77dce0f35a83d07905c5182b41de3f6924b45391aa7393233633"
+  },
+  {
+    "id": "institution-itten-school-ch21",
+    "title": "伊顿学校（Itten School）",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-itten-school-ch21.md",
+    "sha256": "aa8dd9dc373e110723117874fe0dec8d632d10bcb5a855d0910d780732b94932"
+  },
+  {
+    "id": "institution-jena-glass-ch21",
+    "title": "耶钠玻璃厂（Jenaer Glaswerk）",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-jena-glass-ch21.md",
+    "sha256": "c9b3c31fcc120e4033784557cf4e7505ef3c9bcb8d76005aef73653119bc3021"
+  },
+  {
+    "id": "institution-junkers-ch21",
+    "title": "容克斯飞机厂（Junkers）",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-junkers-ch21.md",
+    "sha256": "b82efa074b61cea410040a57c40a772c700f3be2cb4f08c2bd724f5f2c69f825"
+  },
+  {
+    "id": "institution-korring-matthiesen-ch21",
+    "title": "康汀·马修公司（Körting & Matthiesen）",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-korring-matthiesen-ch21.md",
+    "sha256": "00eae3466f49e0b0f08f07cf5fccfa0acf99dcbad2a5fb6ab4dd3ca0f31311b3"
+  },
+  {
+    "id": "institution-kpm-ch21",
+    "title": "柏林皇家瓷厂（KPM）",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-kpm-ch21.md",
+    "sha256": "a050d47be3290a669874a2e679f41c4290abd1bc26e416394f3f1796a96a6c7e"
+  },
+  {
+    "id": "institution-malik-verlag-ch21",
+    "title": "马利克出版社（Malik Verlag）",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-malik-verlag-ch21.md",
+    "sha256": "b5dabe61aff41a1b5b32cefab37f34b7b3190a314b8cb1e7482bfb0b96cbb044"
+  },
+  {
+    "id": "institution-mercedes-benz-ch21",
+    "title": "梅赛德斯-奔驰（Mercedes-Benz）",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-mercedes-benz-ch21.md",
+    "sha256": "2cc31e4e6ae10a04e3565b9c76be7b081526e614d6161872d682d0aec2b297c0"
+  },
+  {
+    "id": "institution-merz-werbezentrale-ch21",
+    "title": "墨茨广告中心（Merz Werbezentrale）",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-merz-werbezentrale-ch21.md",
+    "sha256": "c85da7bf2e759be4a9095e71c43af23b8f51111dcba12b8429fdf25dca05fcea"
+  },
+  {
+    "id": "institution-neue-deutsche-verlag-ch21",
+    "title": "新德国出版社（Neue Deutsche Verlag）",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-neue-deutsche-verlag-ch21.md",
+    "sha256": "a9a37041c90274aba5df6495f51dc89a2d94250835137275af21c228bdeb49b8"
+  },
+  {
+    "id": "institution-novembergruppe-ch21",
+    "title": "十一月学社（十一月组织）",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-novembergruppe-ch21.md",
+    "sha256": "bd46d58c0a41a1830ee70bc3ee3b2fd4269060039f737913dad68a6d746617eb"
+  },
+  {
+    "id": "institution-opel-ch21",
+    "title": "欧宝（Opel）",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-opel-ch21.md",
+    "sha256": "5b1c4413b07396de4e9f8fe2f02d039a7328825b770aa6fd34b89d330342f8ee"
+  },
+  {
+    "id": "institution-rasch-ch21",
+    "title": "埃米尔·拉施（Emil Rasch）",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-rasch-ch21.md",
+    "sha256": "4f3cfb1920de72f4dd90a71f85378f4252f2f452f955c93dc10c31c9493e561d"
+  },
+  {
+    "id": "institution-riemann-school-ch21",
+    "title": "黎曼学校（Riemann-Schule）",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-riemann-school-ch21.md",
+    "sha256": "12e73166ba803c45d304e02653ecdefb1eb9471be9ce20704a7cd214aa0bcac6"
+  },
+  {
+    "id": "institution-ring-neue-werbegestalter-ch21",
+    "title": "新广告设计师环",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-ring-neue-werbegestalter-ch21.md",
+    "sha256": "65c35407861940b8aa788f21969862905856e6b77696098cd75f17eed7eb9b5c"
+  },
+  {
+    "id": "institution-schott-ch21",
+    "title": "肖特公司（Schott）",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-schott-ch21.md",
+    "sha256": "a4b2597c023c63774004617c62fa26a21ab2924e47316c2df1fae4e703ee331f"
+  },
+  {
+    "id": "institution-standard-furniture-ch21",
+    "title": "“标准家具”公司（Standard-Möbel）",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-standard-furniture-ch21.md",
+    "sha256": "3274fefd327c4c88410a0ec71adc0d67c1f1d8942c7f6f42870cb0304191bacb"
+  },
+  {
+    "id": "institution-stuttgart-academy-ch21",
+    "title": "斯图加特艺术学院",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-stuttgart-academy-ch21.md",
+    "sha256": "f340a42d11c70bf57188568fa6e0fee00506bfaf8d6034ec429a75e1fec7602e"
+  },
+  {
+    "id": "institution-tonet-ch21",
+    "title": "托尼特（Tonet）",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-tonet-ch21.md",
+    "sha256": "4945938f98b1853ec5a3aaaf72ffaf6531750d2456a6e010dce0c7ae59d9996e"
+  },
+  {
+    "id": "institution-ullstein-ch21",
+    "title": "乌尔斯坦因出版公司",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-ullstein-ch21.md",
+    "sha256": "088e2952c0aee5c333258274ae91ecc2d23cdd40039ce4c74c4aeaf21676acf3"
+  },
+  {
+    "id": "institution-werbebau-ch21",
+    "title": "“广告构造”（WERBEBAU）",
+    "type": "institution",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\institution\\institution-werbebau-ch21.md",
+    "sha256": "0c943976655167340174abffb263db031a13a55c167bc50a419a5675174c8191"
+  },
+  {
+    "id": "person-albers-ch21",
+    "title": "约瑟夫·亚伯斯（Josef Albers）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-albers-ch21.md",
+    "sha256": "b3ff177918d18a9f2ed925c2ee484820dd359de35cb2a5c51d11eaf4da7e68eb"
+  },
+  {
+    "id": "person-arndt-ch21",
+    "title": "阿尔弗雷德·阿恩特（Alfred Arndt）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-arndt-ch21.md",
+    "sha256": "986a6b5e347536a3e2f00ebd1c230add66d12aa599fc12b41134850965328de0"
+  },
+  {
+    "id": "person-arpke-otto-ch21",
+    "title": "奥托·阿尔佩克",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-arpke-otto-ch21.md",
+    "sha256": "cec6decfdb7d688b50d6cd5f457589acbb8d76feaf8419e740abe92e60a0d67a"
+  },
+  {
+    "id": "person-bayer-ch21",
+    "title": "赫伯特·拜耳（Herbert Bayer）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-bayer-ch21.md",
+    "sha256": "fc5f84852fafb1da2e051905d0f58daeec6acdab9323ef40fb4cc1c7806f8891"
+  },
+  {
+    "id": "person-beecher-ch21",
+    "title": "凯瑟琳·比彻（Catherine Beecher）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-beecher-ch21.md",
+    "sha256": "512d0dba2a79aea171ddebed72d1e3de242a69b0103a0895281b691172fbe354"
+  },
+  {
+    "id": "person-bittrof-max-ch21",
+    "title": "马克斯·比特福",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-bittrof-max-ch21.md",
+    "sha256": "4fb699d6dd2e6c0f61d8f670615a48552f271456148ec5e021f69ff0cd8e5faa"
+  },
+  {
+    "id": "person-bosch-ch21",
+    "title": "罗伯特·博世（Robert Bosch）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-bosch-ch21.md",
+    "sha256": "0c6d72013c341aa5b7de59c3d81bebfb26b7d5bfc8422e0844bfc3ac205f8d85"
+  },
+  {
+    "id": "person-bourgeois-ch21",
+    "title": "维克托·布儒瓦（Victor Bourgeois）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-bourgeois-ch21.md",
+    "sha256": "d0ff8ff23e6629b71c5d98d494f82bbc8565dc39ed742538f99713951a980423"
+  },
+  {
+    "id": "person-brandt-ch21",
+    "title": "玛瑞安·布兰德（Marianne Brandt）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-brandt-ch21.md",
+    "sha256": "45f3450f8fc1375422dfd2f096de3bb3667fcb347d0cdb5f40fa5345e225eb91"
+  },
+  {
+    "id": "person-bredendieck-ch21",
+    "title": "欣·布雷登迪克（Hin Bredendieck）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-bredendieck-ch21.md",
+    "sha256": "b480c9ef6c210fd3d066354c541aceda78a673c7e768cf1d6d9e9d3a2ffd8296"
+  },
+  {
+    "id": "person-breuer-ch21",
+    "title": "马塞尔·布劳耶（Marcel Breuer）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-breuer-ch21.md",
+    "sha256": "08bc356f83912ece8d7401a20bec900dcb77cb2fa61bbafedae3c6fb4126911d"
+  },
+  {
+    "id": "person-burchartz-ch21",
+    "title": "马克斯·布肖茨",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-burchartz-ch21.md",
+    "sha256": "26756a014c3765cd6ac459ba117788dd0b027ae11c14375dbdb54e0dfcf7f31c"
+  },
+  {
+    "id": "person-buscher-ch21",
+    "title": "阿尔玛·布赫（Alma Buscher）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-buscher-ch21.md",
+    "sha256": "bac33367afde4dddf4693f4a231d6763b8719e62da54f1be4f25eab236df5277"
+  },
+  {
+    "id": "person-canis-ch21",
+    "title": "约翰内斯·肯尼斯",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-canis-ch21.md",
+    "sha256": "361d85221139f6c28425dfb0d84dc90922843f780aabc18b0dc94896523bca13"
+  },
+  {
+    "id": "person-cesar-klein-ch21",
+    "title": "西泽·克莱因（Cesar Klein）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-cesar-klein-ch21.md",
+    "sha256": "8dc7ddf5bc6def0f66d0bd7346c5f8bf398d69a6267bcc9be509ea696d7f4cbe"
+  },
+  {
+    "id": "person-corty-dora-ch21",
+    "title": "朵拉·蒙克梅耶·科蒂",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-corty-dora-ch21.md",
+    "sha256": "30d53d4039ad1b464a12f464bd59957d216b1a8dc2af2c36b892d29106a4bf6e"
+  },
+  {
+    "id": "person-defke-ch21",
+    "title": "威廉·德夫克",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-defke-ch21.md",
+    "sha256": "2f127af7d889bb0e160d64107b25cc3ee2b228c11588597db442fdc82be28216"
+  },
+  {
+    "id": "person-dell-ch21",
+    "title": "克里斯汀·戴尔（Christian Dell）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-dell-ch21.md",
+    "sha256": "75e7f050d4c86bd734683cbc05810b71d192a22926c03d623561132d739a4d72"
+  },
+  {
+    "id": "person-dexel-ch21",
+    "title": "沃尔特·德雷赛尔（Walter Dexel）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-dexel-ch21.md",
+    "sha256": "39b85519e79ba644486240c37e651db0f21cd737c14d9fcf64d686c8fccf992d"
+  },
+  {
+    "id": "person-dieckmann-ch21",
+    "title": "埃里希·迪克曼（Erich Dieckmann）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-dieckmann-ch21.md",
+    "sha256": "3dbe39a99d575bc02dce5f003c57a8588e65bfdcfbb093498447c8ce9dfc15bf"
+  },
+  {
+    "id": "person-doesburg-ch21",
+    "title": "特奥·凡·杜斯伯格（Theo van Doesburg）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-doesburg-ch21.md",
+    "sha256": "f11abc4c8853e44eea41f05e338f6ca06a2aeb20a478b1cbe0d8edf78c075ee9"
+  },
+  {
+    "id": "person-ehmcke-ch21",
+    "title": "弗里茨·海尔默特·埃姆克",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-ehmcke-ch21.md",
+    "sha256": "90480c964b34a108e6581b5c4a249a2bfdc99a41d582b04ea11d6a766920a7a7"
+  },
+  {
+    "id": "person-erbar-ch21",
+    "title": "雅各布·艾尔巴尔",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-erbar-ch21.md",
+    "sha256": "2fda61ad518567ff004683d3a37f93598150db3e3a1f04420724e1004e8f5a29"
+  },
+  {
+    "id": "person-erdt-ch21",
+    "title": "汉斯·鲁迪·埃尔特（Hans Rudi Erdt）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-erdt-ch21.md",
+    "sha256": "b27a0a866e279642dd3950cbf46cd05312a0475240af45c934fede9032008f76"
+  },
+  {
+    "id": "person-feininger-ch21",
+    "title": "里奥奈尔·法宁格（Lyonel Feininger）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-feininger-ch21.md",
+    "sha256": "96cc5a1291bc4086e129473fb5f32464aa35c80de22a342e5de2b4ed92e47c73"
+  },
+  {
+    "id": "person-frederick-ch21",
+    "title": "克里斯汀·弗雷德里克（Christine Frederick）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-frederick-ch21.md",
+    "sha256": "df41faf3aae4d00ccba0c1a6a1fc690943dbbd194216a1514843b91bb63701f3"
+  },
+  {
+    "id": "person-frenzel-ch21",
+    "title": "H. K. 弗伦策尔（H. K. Frenzel）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-frenzel-ch21.md",
+    "sha256": "b526c535bf45817868575ed22aeecced24b1fdbce05166a2eb9a04186013d077"
+  },
+  {
+    "id": "person-fuchs-ch21",
+    "title": "海因茨·富克斯（Heinz Fuchs）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-fuchs-ch21.md",
+    "sha256": "bd70baccb599af713de10830b5c81de5673ccae86094ddc84a542e4fe713a5a2"
+  },
+  {
+    "id": "person-gretsch-ch21",
+    "title": "赫尔曼·格雷奇（Herman Gretsch）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-gretsch-ch21.md",
+    "sha256": "e682ee8b32fee5b0b1238dd00eba7b4728704c3a08ce5b35dcd8f58ec906a2f4"
+  },
+  {
+    "id": "person-gropius-ch21",
+    "title": "沃尔特·格罗皮乌斯（Walter Gropius）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-gropius-ch21.md",
+    "sha256": "8d797b186657e5e2d1c5dca58ff7dbecbad4a1a891ed23dfbbbc33c850ec70b2"
+  },
+  {
+    "id": "person-grosz-ch21",
+    "title": "乔治·格罗兹（George Grosz）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-grosz-ch21.md",
+    "sha256": "ef64859cc0ee76529c9c2cf4ded3ecc6b5dca288a4bb35ee789e2cb2e999b945"
+  },
+  {
+    "id": "person-hadank-ch21",
+    "title": "O. W. H. 哈丹克（O. W. H. Hadank）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-hadank-ch21.md",
+    "sha256": "fb17e9b1584bcbc50d60cf215f5b284a5503571c65dd4fc6b1efe80147a99723"
+  },
+  {
+    "id": "person-hannah-hoch-ch21",
+    "title": "汉娜·霍克（Hannah Hoch）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-hannah-hoch-ch21.md",
+    "sha256": "ae034a186f1a84178d2129f53e6c528c93d87666cbcdaa12828a85f17623746f"
+  },
+  {
+    "id": "person-hassenpflug-ch21",
+    "title": "古斯塔夫·哈森福鲁格（Gustav Hassenpfug）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-hassenpflug-ch21.md",
+    "sha256": "eb38dc8f576094d9dce114e1dc44f3a2d083d72be2dc4719171022ed7ce33ed1"
+  },
+  {
+    "id": "person-heartfield-ch21",
+    "title": "约翰·哈特菲尔德（John Heartfeld）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-heartfield-ch21.md",
+    "sha256": "4397aa373e2940a04216f665ba6b020bf341acbc19d04cc859e3ed9474c9c875"
+  },
+  {
+    "id": "person-hesse-ch21",
+    "title": "弗里茨·赫西（Fritz Hesse）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-hesse-ch21.md",
+    "sha256": "aa817250c19219e9c52175862613625f37e66080ed09ad86960f0f5a937f8cfc"
+  },
+  {
+    "id": "person-hitler-ch21",
+    "title": "阿道夫·希特勒（Adolf Hitler）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-hitler-ch21.md",
+    "sha256": "026e26228b2d77eae9f697aee57bb45e7e0b22259da30686734388fcb5c45062"
+  },
+  {
+    "id": "person-hohlwein-ch21",
+    "title": "路德维希·霍尔韦恩（Ludwig Hohlwein）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-hohlwein-ch21.md",
+    "sha256": "ef38d674f1055f9d5c2feb4a1076c7e513ef96516f65b60cb331dfc1ae5d1a85"
+  },
+  {
+    "id": "person-horch-august-ch21",
+    "title": "奥古斯特·霍希（August Horch）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-horch-august-ch21.md",
+    "sha256": "4579301e6cbd962caf86989d4d9d05467c6ef9d1f25d88f4d8e961c1107bb4b1"
+  },
+  {
+    "id": "person-huelsenbeck-ch21",
+    "title": "理查德·胡尔森贝克（Richard Huelsenbeck）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-huelsenbeck-ch21.md",
+    "sha256": "c7e6daa381da11e9e35c07b21051e7c3d8f9f6c3c0b4a5ba5da5475f17cb0130"
+  },
+  {
+    "id": "person-itten-ch21",
+    "title": "约翰内斯·伊顿（Johannes Itten）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-itten-ch21.md",
+    "sha256": "12b5f2e8a39e25f27bcf6dd5a242ed41e92e8efca71ac4108ed501077207d35b"
+  },
+  {
+    "id": "person-jucker-ch21",
+    "title": "卡尔·雅各布·尤克尔（Karl Jacob Jucker）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-jucker-ch21.md",
+    "sha256": "9d97341c76fdcd545933a111a14f19320633fdc1cd441143fb5c9b5fe5f5fab5"
+  },
+  {
+    "id": "person-kandinsky-ch21",
+    "title": "瓦西里·康定斯基（Wassily Kandinsky）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-kandinsky-ch21.md",
+    "sha256": "7bfaa5323d3e9c3f5ba8b77a5bb649e444d7e16c29eed36b9eeb09efd236d726"
+  },
+  {
+    "id": "person-klee-ch21",
+    "title": "保罗·克利（Paul Klee）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-klee-ch21.md",
+    "sha256": "7c1e117b36eb934b7a818f38f50fe845d6aa9e0fd12876e4ea4999f76add948f"
+  },
+  {
+    "id": "person-klinger-julius-ch21",
+    "title": "尤里乌斯·克林格",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-klinger-julius-ch21.md",
+    "sha256": "5ec1645010e6311a9c5f8628b9b58509ae80a995bbdd81d5fb280d2681a27b4f"
+  },
+  {
+    "id": "person-koch-rudolf-ch21",
+    "title": "鲁道夫·柯赫",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-koch-rudolf-ch21.md",
+    "sha256": "79d8c5b1d697c256c0a6240d43cb57a14375c62dd869d93c4b59e48ae9b3d53e"
+  },
+  {
+    "id": "person-korf-kurt-ch21",
+    "title": "库尔特·科尔夫",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-korf-kurt-ch21.md",
+    "sha256": "e088df3712e9d674955aa956528af817be7c8036df2ba4a3c71df995eee9f145"
+  },
+  {
+    "id": "person-kramer-ch21",
+    "title": "费迪南·克莱默（Ferdinand Kramer）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-kramer-ch21.md",
+    "sha256": "f981911c268a51f54e33bdd21a667b6a37e67238a84515088b5a9c635b3ac00d"
+  },
+  {
+    "id": "person-leistikow-ch21",
+    "title": "汉斯·莱斯蒂科（Hans Leistikow）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-leistikow-ch21.md",
+    "sha256": "03c5ebb43f85336a4e714d8ef44ce6e4f3424cf7d2de0af1d6c1bb9d0db0e8d3"
+  },
+  {
+    "id": "person-lorant-ch21",
+    "title": "斯蒂凡·洛伦特",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-lorant-ch21.md",
+    "sha256": "95056fcfc70829e8407a619c21f93b71c7d45c8bae395503bf4fe709e84be920"
+  },
+  {
+    "id": "person-lucia-moholy-ch21",
+    "title": "路西娅·莫霍利（Lucia Moholy）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-lucia-moholy-ch21.md",
+    "sha256": "fb69eb5a61808ffd20f5bbb93b238ec3d87414e9713e3237fcd39ad23ae19f23"
+  },
+  {
+    "id": "person-lurcat-ch21",
+    "title": "安德烈·吕尔萨（André Lurçat）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-lurcat-ch21.md",
+    "sha256": "55d9dc957c57a4f5b14acd1a503fa365838c2133e773c3f37ed8762ba1222b9e"
+  },
+  {
+    "id": "person-marcks-ch21",
+    "title": "格哈德·马克斯（Gerhard Marcks）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-marcks-ch21.md",
+    "sha256": "47378669591b811d7c1a998bb3ff784577a806860b53e7dd0bb0fdf43c97e5d0"
+  },
+  {
+    "id": "person-may-ernst-ch21",
+    "title": "恩斯特·梅（Ernst May）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-may-ernst-ch21.md",
+    "sha256": "5c3a990d5d1cd547ce6f1c46495bdddf0d4e9f868a4cce80483d4e5d372c2620"
+  },
+  {
+    "id": "person-maybach-ch21",
+    "title": "威廉·迈巴赫（Wilhelm Maybach）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-maybach-ch21.md",
+    "sha256": "331cdd4b788fd4a6938943bee91addea405c51dd76dc6e2766c2dfbfbef7cbe8"
+  },
+  {
+    "id": "person-meyer-adolf-ch21",
+    "title": "阿道夫·迈耶（Adolf Meyer）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-meyer-adolf-ch21.md",
+    "sha256": "7a21ccbe08442d52410318d79ea424b311ca67fdf4a28059a2bbd6df930e9be2"
+  },
+  {
+    "id": "person-meyer-hannes-ch21",
+    "title": "汉斯·迈耶（Hannes Meyer）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-meyer-hannes-ch21.md",
+    "sha256": "bb48df47bfedda1e51c742707d9eebb7328fce543acd4183f104d9461ce055cc"
+  },
+  {
+    "id": "person-meyerhuber-ch21",
+    "title": "威廉·梅耶胡佛（Wilhelm Meyerhuber）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-meyerhuber-ch21.md",
+    "sha256": "54c31f8fd61c2c08f1e708aa156a9743d329663d6baa5b23cabea0a759f43035"
+  },
+  {
+    "id": "person-mies-ch21",
+    "title": "米斯·凡·德·罗（Mies van der Rohe）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-mies-ch21.md",
+    "sha256": "e4dff3a639c6421d8bc4d78e786b8aec1ae4573823aeb38b38fc342bc8aab02f"
+  },
+  {
+    "id": "person-moholy-nagy-ch21",
+    "title": "拉兹洛·莫霍利·纳吉（László Moholy-Nagy）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-moholy-nagy-ch21.md",
+    "sha256": "6983794b8e3bd7bd63c6db4fa2931b6eedd148b5c6f00f5036a78821785ca2e1"
+  },
+  {
+    "id": "person-muche-ch21",
+    "title": "乔格·穆赫（Georg Muche）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-muche-ch21.md",
+    "sha256": "880b101604b14adfd8dbbbff3d88d503d807d3f94e3311d426b16bbf91b46011"
+  },
+  {
+    "id": "person-muenzenberg-ch21",
+    "title": "威利·明岑贝格",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-muenzenberg-ch21.md",
+    "sha256": "1bffc3aea732923c0eec97e1f49ef2bbee49b1844faca0122d00d7d8b8195694"
+  },
+  {
+    "id": "person-muthesius-ch21",
+    "title": "赫尔曼·穆特休斯（Herman Muthesius）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-muthesius-ch21.md",
+    "sha256": "12ce7e119ba440eb78ff37bb0ee28eea417b30f496cebb6f2543d36ff1605b37"
+  },
+  {
+    "id": "person-neumann-neander-ch21",
+    "title": "恩斯特·诺伊曼-尼安德（Ernst Neumann-Neander）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-neumann-neander-ch21.md",
+    "sha256": "55ac2b25d50d5f1d9ee00290a6639b5d898ae0cea6bc02783f342088a913ff9e"
+  },
+  {
+    "id": "person-olbrich-ch21",
+    "title": "约瑟夫·奥布里奇（Joseph Olbrich）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-olbrich-ch21.md",
+    "sha256": "1b660feaa8db8916b7652150e1de573851ac315616f624762e09dc459d5b9bee"
+  },
+  {
+    "id": "person-otte-ch21",
+    "title": "贝妮塔·奥特（Benita Otte）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-otte-ch21.md",
+    "sha256": "27b3aa204d118643b46809877e7bb0ac6641c23c65e73b1bcacc2b64e6a5f86c"
+  },
+  {
+    "id": "person-ottler-ch21",
+    "title": "奥托·欧特勒（Otto Ottler）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-ottler-ch21.md",
+    "sha256": "3576f5fdf0448d2e9a1b7b0532af10b8d84bf2466aa6fe7cfb1d6ffcc2dbaa17"
+  },
+  {
+    "id": "person-oud-ch21",
+    "title": "J. J. P. 乌德琴（J. J. P. Oud）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-oud-ch21.md",
+    "sha256": "0de8cd3bd3fb59bdcee7410b61ddb7ae9c162a6c30805ba09a8bd4359961b531"
+  },
+  {
+    "id": "person-pankok-ch21",
+    "title": "伯恩哈德·潘科（Bernhard Pankok）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-pankok-ch21.md",
+    "sha256": "3ca872bfaa152c22d556334ee7580ee5adbff9127afebce5a1830c7c34fdbbb4"
+  },
+  {
+    "id": "person-pap-ch21",
+    "title": "久洛·帕普（Gyula Pap）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-pap-ch21.md",
+    "sha256": "c18b670e0ee9b3c666555e8463c27f00125161775519e46aea9f00da7f641169"
+  },
+  {
+    "id": "person-pechmann-ch21",
+    "title": "巩特尔·旺·佩奇曼（Günther von Pechmann）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-pechmann-ch21.md",
+    "sha256": "75f804b95c3b53041b85f75c5391e799a6c9eadc6346b544cc522dd7cba19667"
+  },
+  {
+    "id": "person-pechstein-ch21",
+    "title": "马克思·佩克斯坦（Max Pechstein）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-pechstein-ch21.md",
+    "sha256": "4d9db90d95a4ba1823f8c34cb894e6304b5faa465f63fd286ac95bf3f684bd5b"
+  },
+  {
+    "id": "person-peterhans-ch21",
+    "title": "沃尔特·佩德汉斯（Walter Peterhans）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-peterhans-ch21.md",
+    "sha256": "eb8ccdccaab35a221d88065fe4439dc97e5ab205b45548472e3414f2cdbc9bfe"
+  },
+  {
+    "id": "person-petri-ch21",
+    "title": "特鲁多·佩特里（Trude Petri）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-petri-ch21.md",
+    "sha256": "7981fb469fce0677a9afc4b4eaa8b04264d918dad91b23cdae8de4681d525561"
+  },
+  {
+    "id": "person-poelzig-ch21",
+    "title": "汉斯·波尔兹格（Hans Polzig）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-poelzig-ch21.md",
+    "sha256": "fc664d35c967ca85fbf9839f0ce6c43657f9279ea43ba32918d0b6a1906e5b69"
+  },
+  {
+    "id": "person-porstmann-ch21",
+    "title": "沃尔特·博斯曼（Dr. Walter Portsmann）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-porstmann-ch21.md",
+    "sha256": "0833b3abd5849c0a9419ecef861c242cb24c66ac5680dca7d3a94206b89c26c8"
+  },
+  {
+    "id": "person-reich-ch21",
+    "title": "丽丽·莱许（Lilly Reich）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-reich-ch21.md",
+    "sha256": "3fd2e3b9a1b5f37d7150b5d8812caf4c258a4c1d01521d6e48940de293b55cb7"
+  },
+  {
+    "id": "person-reiner-imre-ch21",
+    "title": "伊姆雷·赖纳",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-reiner-imre-ch21.md",
+    "sha256": "869e5701d46e5d9032cc5e0c88c5f01b869169a4a1c432bf9c28c02dcd0b4a25"
+  },
+  {
+    "id": "person-renner-ch21",
+    "title": "保罗·伦纳",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-renner-ch21.md",
+    "sha256": "ae95fb0e7155b093a1bd62a6574e28cef0535cc75468c74b9f5c26b87405b4f0"
+  },
+  {
+    "id": "person-rohl-ch21",
+    "title": "卡尔·彼得·罗尔（Karl Peter Rohl）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-rohl-ch21.md",
+    "sha256": "314122422cf82cf86b7bd3d1b2d46c0aca7b054ffc9b04d369825cad2f8dfc94"
+  },
+  {
+    "id": "person-rosen-fritz-ch21",
+    "title": "弗里茨·罗森",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-rosen-fritz-ch21.md",
+    "sha256": "d9777258a28fff7187d6afcdb9388125f13edecc18dcac9f91623eded7a02ef4"
+  },
+  {
+    "id": "person-rumpler-ch21",
+    "title": "爱德蒙·仑普勒（Edmund Rumpler）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-rumpler-ch21.md",
+    "sha256": "ff279e72f6dcf5971e75517efcae52459a44af3d2e6355cfac4c50840dbe5836"
+  },
+  {
+    "id": "person-scharoun-ch21",
+    "title": "汉斯·夏隆（Hans Scharoun）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-scharoun-ch21.md",
+    "sha256": "f0bd7414e6e425f712e578ef63709dafbb4c8028355dfbdf80051a3844b07884"
+  },
+  {
+    "id": "person-scheper-ch21",
+    "title": "汉尼克·舍佩尔（Hinnerk Scheper）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-scheper-ch21.md",
+    "sha256": "f96703d8c5f93a8e3052f863ebb0516c7579141d7dd76577f02ec9efca22f2df"
+  },
+  {
+    "id": "person-schlemmer-ch21",
+    "title": "奥斯卡·施莱默（Oskar Schlemmer）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-schlemmer-ch21.md",
+    "sha256": "03501301045b9bf5a403cafc5b62d0129b860c317fe50a993a4b5a20d6eb375c"
+  },
+  {
+    "id": "person-schmidt-joost-ch21",
+    "title": "约斯特·施密特（Joost Schmidt）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-schmidt-joost-ch21.md",
+    "sha256": "d08fbf0c756eb625cf41bc6404186a8752c11fc57ae64c4fd75a445732736060"
+  },
+  {
+    "id": "person-schnackenberg-ch21",
+    "title": "沃尔特·施纳肯伯格（Walter Schnackenberg）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-schnackenberg-ch21.md",
+    "sha256": "1f325bbad49fbcaffa0fae1775914a24d316b2802c78d15246d194f7b39b4b2a"
+  },
+  {
+    "id": "person-schneck-ch21",
+    "title": "阿道夫·施内克（Adolf Schneck）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-schneck-ch21.md",
+    "sha256": "dea6dfb606b083b21416087d39902eeb13ef278052a91700338a7390e1325b3a"
+  },
+  {
+    "id": "person-schneidler-ch21",
+    "title": "F. H. 恩斯特·施耐德勒",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-schneidler-ch21.md",
+    "sha256": "8da3c747c112ca14eff8438143523e044dfe94bffbe9e13f6b647723185c7f9c"
+  },
+  {
+    "id": "person-schulpig-ch21",
+    "title": "卡尔·施匹克",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-schulpig-ch21.md",
+    "sha256": "c2eb031c2bd0e1d26eeabadcee08561437df148c6bd186a5c39bc4067191539c"
+  },
+  {
+    "id": "person-schuster-ch21",
+    "title": "弗兰兹·舒斯特（Franz Schuster）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-schuster-ch21.md",
+    "sha256": "085a8a4cf7bcc0afb28a5e8e7966e83c1b5cfce703af666792a73bd2ae06d4fd"
+  },
+  {
+    "id": "person-schutte-lihotzky-ch21",
+    "title": "玛格丽特·许特·利霍茨基（Margarete Schütte-Lihotzky）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-schutte-lihotzky-ch21.md",
+    "sha256": "f400e6c2e7bf8d9e7fe10684367d103e1044a10f21560777c68e9945d937080c"
+  },
+  {
+    "id": "person-schwitters-ch21",
+    "title": "库尔特·施维特斯（Kurt Schwitters）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-schwitters-ch21.md",
+    "sha256": "2c905d222969f38349f95a1449af3ef22d75fb849c3672a548ce42616fe3fe33"
+  },
+  {
+    "id": "person-sommerfeld-ch21",
+    "title": "阿道夫·萨默菲尔德（Adolf Sommerfield）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-sommerfeld-ch21.md",
+    "sha256": "ca2fc89697f5495f3c632bcd9eac60ce98d05db39713c52ded90bbd431f1fcb8"
+  },
+  {
+    "id": "person-stam-ch21",
+    "title": "马特·斯坦（Mart Stam）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-stam-ch21.md",
+    "sha256": "e7888c4dd38e7531f588d3b8ada9542e75542879dcfdd44ef454d4749211d3e6"
+  },
+  {
+    "id": "person-stankowski-ch21",
+    "title": "安东·斯坦科夫斯基",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-stankowski-ch21.md",
+    "sha256": "18c410a1ed9858546afb98efb9f2871f96d7fc59e659a06d00a28cadc09f5a07"
+  },
+  {
+    "id": "person-stolzl-ch21",
+    "title": "根塔·斯托尔兹（Gunta Stölzl）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-stolzl-ch21.md",
+    "sha256": "833186815549250588c8068e04c504420d18a329fa9f42beb158d2c497f67102"
+  },
+  {
+    "id": "person-taut-bruno-ch21",
+    "title": "布朗诺·陶特（Bruno Taut）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-taut-bruno-ch21.md",
+    "sha256": "f42450dfabcf8fb37b1e6ad26c11398190fa6e514975c87e667c911e2fbb5156"
+  },
+  {
+    "id": "person-tiersch-ch21",
+    "title": "保罗·泰尔施（Paul Tiersch）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-tiersch-ch21.md",
+    "sha256": "73aaf0a31ef791f0f39b171f7b34a879ff7bc2d813e4afbcd419cf4678584c1b"
+  },
+  {
+    "id": "person-trump-georg-ch21",
+    "title": "格奥尔格·特朗普",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-trump-georg-ch21.md",
+    "sha256": "30413b289b18b2905cdbfb267809d34d8a02f4bdafa49c16d5d8163bd3e1f372"
+  },
+  {
+    "id": "person-tschichold-ch21",
+    "title": "扬·奇肖尔德（Jan Tschichold）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-tschichold-ch21.md",
+    "sha256": "e45e213f1276adf68b3fd51fefafdce12833a942b72ffd6fd9491d3a671582c8"
+  },
+  {
+    "id": "person-tumpel-ch21",
+    "title": "沃尔夫冈·廷佩尔（Wolfgang Tümpel）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-tumpel-ch21.md",
+    "sha256": "e457214fea8cbe080a007713526e4e2c17c30851ea4ff5af08324fb4ec61618b"
+  },
+  {
+    "id": "person-umbehr-ch21",
+    "title": "奥托·恩贝尔（Otto Umbehr，又名恩波）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-umbehr-ch21.md",
+    "sha256": "5c646c7c999ff54d6fa92d9f8d51f66df0dbfc0c06d3a13fb2738787b08960ab"
+  },
+  {
+    "id": "person-van-de-velde-ch21",
+    "title": "亨利·凡·德·威尔德（Henry Van de Velde）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-van-de-velde-ch21.md",
+    "sha256": "c3568076148a12c93eeca1eea7fc0679bc045e46ad6e80d4c5ead555b04010c0"
+  },
+  {
+    "id": "person-wagenfeld-ch21",
+    "title": "威廉·华根菲尔德（Wilhelm Wagenfeld）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-wagenfeld-ch21.md",
+    "sha256": "1742acd3087683f82d485bad0a6df3d4220b34578ff7103bf06a19bf180a36f8"
+  },
+  {
+    "id": "person-wieland-herzfelde-ch21",
+    "title": "维兰特·赫兹菲尔德（Wieland Herzfelde）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-wieland-herzfelde-ch21.md",
+    "sha256": "27092f76894ded4a15b21e71ebd7d6f5496b3b163e04422f993a187ceb6acdfa"
+  },
+  {
+    "id": "person-wiertz-jupp-ch21",
+    "title": "贾博·维尔兹",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-wiertz-jupp-ch21.md",
+    "sha256": "6fe8acfaf8e6df4a958bfd408286dc92f72c877a6b31e343bd3534411a9c8536"
+  },
+  {
+    "id": "person-wildenhain-ch21",
+    "title": "玛格丽特·弗里德兰德·维尔登海恩（Marguerite Friedlander-Wildenhain）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-wildenhain-ch21.md",
+    "sha256": "8148421432e9160a06ea1b61725fd403eac685b6cf9736eea056630f39ab288e"
+  },
+  {
+    "id": "person-willrab-willy-ch21",
+    "title": "威利·维尔伯",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-willrab-willy-ch21.md",
+    "sha256": "e35f185ba929fef129ff437bb4d91d1d803310c1c0e28345e3d15d98901d1983"
+  },
+  {
+    "id": "person-zietara-ch21",
+    "title": "瓦伦汀·兹特拉（Valentin Zietara）",
+    "type": "person",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\person\\person-zietara-ch21.md",
+    "sha256": "86babf58ca3c70952943548fae52c7ec20e402d0f7546d43bc36ab5768831894"
+  },
+  {
+    "id": "publication-aiz-ch21",
+    "title": "《工人画报》（Arbeiter Illustrierte Zeitung, AIZ）",
+    "type": "publication",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\publication\\publication-aiz-ch21.md",
+    "sha256": "ea993bf186ee0202c327bf69cd30628da01f0cf375398d38c001e9d2d0b91d4d"
+  },
+  {
+    "id": "publication-alpine-architecture-ch21",
+    "title": "《阿尔卑斯山的建筑》（Alpine Architecture）",
+    "type": "publication",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\publication\\publication-alpine-architecture-ch21.md",
+    "sha256": "07fba58a17cbfccac354b7a5429c80f3a2591e5f76594fc7f988f701a5059b75"
+  },
+  {
+    "id": "publication-bauhaus-books-ch21",
+    "title": "包豪斯丛书（Bauhausbücher）",
+    "type": "publication",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\publication\\publication-bauhaus-books-ch21.md",
+    "sha256": "007a6e57b551af769026af5afa49fd919229a09bbaf62a5bc98fb0bb1374b021"
+  },
+  {
+    "id": "publication-berliner-illustrierte-ch21",
+    "title": "《柏林画报》（Berliner Illustrierte Zeitung）",
+    "type": "publication",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\publication\\publication-berliner-illustrierte-ch21.md",
+    "sha256": "5d42c76bfe9abb90571235e3228a9ca1f3a0408e7354b946620b5bc48e7dd3dc"
+  },
+  {
+    "id": "publication-dadaco-ch21",
+    "title": "《达达派》（Dadaco）",
+    "type": "publication",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\publication\\publication-dadaco-ch21.md",
+    "sha256": "2366ad4ab7c0f5959517cf9529636042f9de441b291e6c21f9e00fc43bc35093"
+  },
+  {
+    "id": "publication-der-dada-ch21",
+    "title": "《达达》（Der Dada）",
+    "type": "publication",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\publication\\publication-der-dada-ch21.md",
+    "sha256": "ff5e3dd4c3142730da95f347e57eadaf06940e6a0a0e5f88611ba3c8a1eee981"
+  },
+  {
+    "id": "publication-die-neue-typographie-ch21",
+    "title": "《新版式》（Die Neue Typographie）",
+    "type": "publication",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\publication\\publication-die-neue-typographie-ch21.md",
+    "sha256": "90c9e25be3dc42e61f45f0a1b784dc1d77352148cab97d3e8d56779b756eaab1"
+  },
+  {
+    "id": "publication-dissolution-of-cities-ch21",
+    "title": "《城市的解散》（The Dissolution of Cities）",
+    "type": "publication",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\publication\\publication-dissolution-of-cities-ch21.md",
+    "sha256": "2bdd51722f5c95abee39dd89ce7444dc38177fa084d3e0305972ce7dca33098e"
+  },
+  {
+    "id": "publication-frankfurt-register-ch21",
+    "title": "《法兰克福记录者》（Frankfurt Register）",
+    "type": "publication",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\publication\\publication-frankfurt-register-ch21.md",
+    "sha256": "f4a93fdccd289413a082f3ecaece9a0660cff94dc1288856141cd1e49d757ffd"
+  },
+  {
+    "id": "publication-gebrauchsgraphik-ch21",
+    "title": "《国际广告艺术》（Gebrauchsgraphik）",
+    "type": "publication",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\publication\\publication-gebrauchsgraphik-ch21.md",
+    "sha256": "a57cd71d84b087f597ba05aa31711feae761eeff89daed3516837a8d3205eb72"
+  },
+  {
+    "id": "publication-gefesselter-blick-ch21",
+    "title": "《注视》（Gefesselter Blick）",
+    "type": "publication",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\publication\\publication-gefesselter-blick-ch21.md",
+    "sha256": "bfe8728c030d8fb0757e4f4a71b45eda9bc0de92ee43a2a497a052884698c53e"
+  },
+  {
+    "id": "publication-mecano-ch21",
+    "title": "《机械》（Mécano）",
+    "type": "publication",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\publication\\publication-mecano-ch21.md",
+    "sha256": "ba1a9f0b6bf7b3759bc2d2659d59fbb856e534e706c302b32d3db7b793dea369"
+  },
+  {
+    "id": "publication-merz-magazine-ch21",
+    "title": "《墨茨》（Merz）",
+    "type": "publication",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\publication\\publication-merz-magazine-ch21.md",
+    "sha256": "06daf9e0647d90a977db26e64ce3853fd7f162c4cf9ad1a700131f330c4b85f5"
+  },
+  {
+    "id": "publication-neue-jugend-ch21",
+    "title": "《新青年》（Neue Jugend）",
+    "type": "publication",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\publication\\publication-neue-jugend-ch21.md",
+    "sha256": "ea3aa9c6431c5126c08f9ff5f813144110b6b207f10b571da5ae4830173a6a38"
+  },
+  {
+    "id": "publication-veshch-ch21",
+    "title": "《物象》（Veshch）",
+    "type": "publication",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\publication\\publication-veshch-ch21.md",
+    "sha256": "5ab3d54c2625d36e131e42e188474e37b5150aafc0a364818522d6d7c8503d1f"
+  },
+  {
+    "id": "term-akzidenz-grotesk-ch21",
+    "title": "商业异体（Akzidenz Grotesk）",
+    "type": "term",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\term\\term-akzidenz-grotesk-ch21.md",
+    "sha256": "0f39d02030dd50ef3c553f37db2ed2157a7af7839125459b3571487d57301416"
+  },
+  {
+    "id": "term-din-ch21",
+    "title": "德国工业标准（DIN）",
+    "type": "term",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\term\\term-din-ch21.md",
+    "sha256": "a00ce216643cb20223f2b26ef21949d948d9062ab6cfbbb7ed9b665ca58e0145"
+  },
+  {
+    "id": "term-protos-ch21",
+    "title": "普罗多斯（Protos）",
+    "type": "term",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\term\\term-protos-ch21.md",
+    "sha256": "ae5ac6dc7aedfcf7d9660952c96b115935c5063c7f683982b8fa9ff4bc9c7e7b"
+  },
+  {
+    "id": "work-adler-gropius-body-ch21",
+    "title": "格罗皮乌斯设计的阿德勒车身",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-adler-gropius-body-ch21.md",
+    "sha256": "10d368e92523b752c68be952b66065017be943968680d246ec54d3190ed40d25"
+  },
+  {
+    "id": "work-albers-combination-writing-ch21",
+    "title": "亚伯斯“作文体”（combination writing）",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-albers-combination-writing-ch21.md",
+    "sha256": "d642949f5b689683d2cde0cf90102aef25f19fe557882bf397e33678ea1d9d3b"
+  },
+  {
+    "id": "work-barcelona-chair-ch21",
+    "title": "巴塞罗那椅",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-barcelona-chair-ch21.md",
+    "sha256": "a3f7122486004eb93651dcde1bd5af17614e141aac65e018c60856affe06f90f"
+  },
+  {
+    "id": "work-barcelona-table-ch21",
+    "title": "十字支架玻璃咖啡桌",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-barcelona-table-ch21.md",
+    "sha256": "4a77b1264d0a2f6238188518e62c899d112887f553ab3b0fb677d673374a48d3"
+  },
+  {
+    "id": "work-bauhaus-building-dessau-ch21",
+    "title": "德绍包豪斯校舍",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-bauhaus-building-dessau-ch21.md",
+    "sha256": "4da8cb40f5b19deffd025c7e06f0a18c74d29591ef0e50ad0a65d8254c414741"
+  },
+  {
+    "id": "work-bauhaus-logo-ch21",
+    "title": "包豪斯校徽",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-bauhaus-logo-ch21.md",
+    "sha256": "0fe7978323b8df20899762330e0446c06337e4d17fc7ac3a7da9eb03a3c9c20d"
+  },
+  {
+    "id": "work-bauhaus-manifesto-woodcut-ch21",
+    "title": "《包豪斯宣言》封面木刻",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-bauhaus-manifesto-woodcut-ch21.md",
+    "sha256": "9895299799f21213e99bce14a6d7a6916dcd09e27ee364a38cbfcfb6c4eacdfd"
+  },
+  {
+    "id": "work-bayer-catalogue-cover-ch21",
+    "title": "1923 年展览图册封面",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-bayer-catalogue-cover-ch21.md",
+    "sha256": "d383b9068a9481bfa448c573c51341c621cc3c74a596747ac6f03c4bc6e8b087"
+  },
+  {
+    "id": "work-bayer-universal-ch21",
+    "title": "拜耳“通用”（universal）字母表",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-bayer-universal-ch21.md",
+    "sha256": "4a3a59f08a0210a79583bcc134e27ceeed8b119a352e8139a8c6ebe184692c57"
+  },
+  {
+    "id": "work-beton-ch21",
+    "title": "“贝通”（Beton）",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-beton-ch21.md",
+    "sha256": "b5e26a40cc1e679059425bd9a58e969107901d114260c84a1f64f16bc17c2555"
+  },
+  {
+    "id": "work-brandt-metalware-ch21",
+    "title": "金属工作室的茶壶、水罐与果盘",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-brandt-metalware-ch21.md",
+    "sha256": "7c26f259f9cc1f8007fd83ea4f0de0018bb40f854a01e30ece4f4cf2687e948d"
+  },
+  {
+    "id": "work-bredendieck-folding-chair-ch21",
+    "title": "布雷登迪克钢管胶合板折叠椅",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-bredendieck-folding-chair-ch21.md",
+    "sha256": "6f6710a237d91a8086f22ef2f815ef7e8973d092b8a3a67a162d58808a4c1d21"
+  },
+  {
+    "id": "work-breuer-chair-ch21",
+    "title": "布劳耶樱桃木座椅",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-breuer-chair-ch21.md",
+    "sha256": "5108797d05cbb3f673014ee24e8935822ab9a8ccd41ca35b43cf7242c2986e53"
+  },
+  {
+    "id": "work-breuer-steel-furniture-ch21",
+    "title": "布劳耶的钢管桌椅",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-breuer-steel-furniture-ch21.md",
+    "sha256": "f1bfd93fb69a69b55a28fc0c7057a7ad9c723b648e3c9da93a0f60d1ba579f1b"
+  },
+  {
+    "id": "work-britz-housing-ch21",
+    "title": "布里茨住宅（Hufeisensiedlung）",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-britz-housing-ch21.md",
+    "sha256": "33415624fe187bfa3afe0937c680aa534cef88e213ec52ee55fb5fd31e0e6eb0"
+  },
+  {
+    "id": "work-brno-chair-ch21",
+    "title": "布尔诺椅（Brno chair）",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-brno-chair-ch21.md",
+    "sha256": "5e11073c1a88ac4cdb3d4685746d493f0d9d7d3b54c42e4b24ce609b27f27baf"
+  },
+  {
+    "id": "work-cesca-chair-ch21",
+    "title": "西斯卡椅（Cesca chair）",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-cesca-chair-ch21.md",
+    "sha256": "decc1b91de1cbb82435996bf5c25a7c0a8033f09218862aa143ea4856aacb1a7"
+  },
+  {
+    "id": "work-dada-club-manifesto-ch21",
+    "title": "《达达俱乐部计划书》标志（图21.01）",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-dada-club-manifesto-ch21.md",
+    "sha256": "38f94b98bcc1458fdd0328ee87628497d512a5dff717ed8dece85a244eb3f4b8"
+  },
+  {
+    "id": "work-defke-zucker-poster-ch21",
+    "title": "《朱克》海报",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-defke-zucker-poster-ch21.md",
+    "sha256": "6ff2764e71a7c37ca3da12f30ce549ef5178faa4a9f168b3a1167d0c3e7efb65"
+  },
+  {
+    "id": "work-ehmcke-press-expo-identity-ch21",
+    "title": "1928 年科隆出版社展视觉系统",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-ehmcke-press-expo-identity-ch21.md",
+    "sha256": "99d7bd967259735b5a02da5b4d8eddf1c1c491fd1838a5a68856d617a105be8c"
+  },
+  {
+    "id": "work-erbar-typeface-ch21",
+    "title": "“几何体”（Erbar）",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-erbar-typeface-ch21.md",
+    "sha256": "e16e0abc1439a463b0042cec48afd88207f3b6df81c31c8ba64a3681aa21cf6c"
+  },
+  {
+    "id": "work-fagus-factory-ch21",
+    "title": "法格斯鞋楦厂（Fagus Factory）",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-fagus-factory-ch21.md",
+    "sha256": "4ec0f2437bea883cf99979dc4a2372a7398139e9e72aa1959b71190242026214"
+  },
+  {
+    "id": "work-first-russian-exhibition-cover-ch21",
+    "title": "“第一届俄罗斯博览会”封面",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-first-russian-exhibition-cover-ch21.md",
+    "sha256": "64259be4f027488be41607396e7f882f3fb0f3d384cf03b0fe47a675de9123f4"
+  },
+  {
+    "id": "work-frankfurt-kitchen-ch21",
+    "title": "法兰克福厨房",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-frankfurt-kitchen-ch21.md",
+    "sha256": "bb6aa5735939d864e8798aaa3ca3d069413e95c9f784ea25a1d0483f6bc682fe"
+  },
+  {
+    "id": "work-futura-ch21",
+    "title": "“未来体”（Futura）",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-futura-ch21.md",
+    "sha256": "f9c8b1ceec245544f78822212418336c4c637c0a0378b106f6e9c1627cc434d9"
+  },
+  {
+    "id": "work-futura-promo-sheet-ch21",
+    "title": "“未来”字体促销材料",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-futura-promo-sheet-ch21.md",
+    "sha256": "55e03e09d0ae514eebe1cd3236480162d59e4ff7ac8b60b97885fd0c2af45557"
+  },
+  {
+    "id": "work-gretsch-1382-ch21",
+    "title": "阿茨贝格 1382 型餐具",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-gretsch-1382-ch21.md",
+    "sha256": "9622f34c42ba65635b844d9d17e9a9b80a11f1cf7ba021d7dace2b029d92b7e0"
+  },
+  {
+    "id": "work-hadank-brand-design-ch21",
+    "title": "哈丹克的商标与包装设计",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-hadank-brand-design-ch21.md",
+    "sha256": "f8da7a738b051d84dafb0c3c71810fdfd022eadb2a39753193989fec2357f5eb"
+  },
+  {
+    "id": "work-halle-tea-service-ch21",
+    "title": "哈雷（Halle）茶具",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-halle-tea-service-ch21.md",
+    "sha256": "d511539e208861ac97530f558191359539a0a523792912efd0e9a816ef95978d"
+  },
+  {
+    "id": "work-hassenpflug-folding-ch21",
+    "title": "哈森福鲁格的木制折叠桌椅",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-hassenpflug-folding-ch21.md",
+    "sha256": "f12fc492a9903e0de986ebe740bb67858aead13b1ace2772f82e060ba0152564"
+  },
+  {
+    "id": "work-haus-am-horn-ch21",
+    "title": "霍恩街住宅（Haus am Horn）",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-haus-am-horn-ch21.md",
+    "sha256": "2025a40e47036fa591b1a9c1c15a437db6d7896d4e2c35105168754ed59f7e1a"
+  },
+  {
+    "id": "work-heartfield-adolf-superman-ch21",
+    "title": "《超人阿道夫，吞下金子并喷出锡》",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-heartfield-adolf-superman-ch21.md",
+    "sha256": "38c4586e158b6901ec5b81010ad26c0a1dde9f680885d6259f98d5ad25f8fd01"
+  },
+  {
+    "id": "work-heartfield-five-fingers-ch21",
+    "title": "1928 年选举报道图像“手有五指”",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-heartfield-five-fingers-ch21.md",
+    "sha256": "478bb4d93469186499e8991d336615301359e7f2389722689c62c56872a9c787"
+  },
+  {
+    "id": "work-heartfield-oil-cover-ch21",
+    "title": "辛克莱《油》（Oil）封面",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-heartfield-oil-cover-ch21.md",
+    "sha256": "f1175f0befa4fa956a369150718f4bb45d033b13be9e04ac62184578050b313f"
+  },
+  {
+    "id": "work-hoch-kitchen-knife-ch21",
+    "title": "《用达达牌厨刀割掉德国最后的魏玛冗余文化时代》",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-hoch-kitchen-knife-ch21.md",
+    "sha256": "deb0214b0d0671b5eabb1d35e79c3ed12e887e76dab9b09946c41904ed150b40"
+  },
+  {
+    "id": "work-hohlwein-german-summer-ch21",
+    "title": "《德国夏天》海报",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-hohlwein-german-summer-ch21.md",
+    "sha256": "1ca129be451690d10151182b91acc7a9ccb6c45204e4fa7c26275672706897e3"
+  },
+  {
+    "id": "work-jedermann-fussball-ch21",
+    "title": "《人人足球》封面（图21.02）",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-jedermann-fussball-ch21.md",
+    "sha256": "f43ab695547e89f9a06bbe7719fffaf80bb00db8b76bf3496bae0062cc17c249"
+  },
+  {
+    "id": "work-kabel-ch21",
+    "title": "“卡贝尔”（Kabel）",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-kabel-ch21.md",
+    "sha256": "540b7871deac0a1de81f9c3fe37fe40bcde5c5434713e66da607e263d05567e7"
+  },
+  {
+    "id": "work-kandem-lamp-ch21",
+    "title": "康登（Kandem）床头灯",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-kandem-lamp-ch21.md",
+    "sha256": "fdee807449ba505a90b1ad8677974347c28aae90c3b6a1ae74a081c5ae188f18"
+  },
+  {
+    "id": "work-kramer-heater-ch21",
+    "title": "克莱默加热器（Kramer-Ofen）",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-kramer-heater-ch21.md",
+    "sha256": "fca258985614ba584b5aaf45e5ffc5e90d499a2151e669726389b4bc521e9667"
+  },
+  {
+    "id": "work-mercedes-emblem-ch21",
+    "title": "梅赛德斯-奔驰三棱星标志",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-mercedes-emblem-ch21.md",
+    "sha256": "7928afe696e87d5a2f23875225b6d89624f07f036acbcaaa054f859b5d93d386"
+  },
+  {
+    "id": "work-mercedes-grosser-ch21",
+    "title": "梅赛德斯-奔驰“格鲁斯”（Grosser）",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-mercedes-grosser-ch21.md",
+    "sha256": "7a860f064b6d083fbd73c043e5364b6681a8d930891ea892997b31a26860ddfa"
+  },
+  {
+    "id": "work-merz-2-cover-ch21",
+    "title": "《墨茨 II》封面",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-merz-2-cover-ch21.md",
+    "sha256": "c797e0adbd4feb544388e82b9ac314a551269cefdcf65d8bca2820576f9a5721"
+  },
+  {
+    "id": "work-merz-theater-poster-ch21",
+    "title": "《墨茨剧场》海报",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-merz-theater-poster-ch21.md",
+    "sha256": "4991452df05bf81bad6bc8167e839d0018ef5eedd55b09cbf7f0fa5b80d13468"
+  },
+  {
+    "id": "work-mr10-chair-ch21",
+    "title": "MR10 型悬臂钢管椅",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-mr10-chair-ch21.md",
+    "sha256": "cd8d232038ef9e66199a4338ec006f820cab5b66ba08831ef68e18e1673356ac"
+  },
+  {
+    "id": "work-neuland-ch21",
+    "title": "“诺伊兰”（Neuland）",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-neuland-ch21.md",
+    "sha256": "bb2e62a681f10aaadb6b5def92bb141b8bf740cb0bfee50312046d37e49fe2bd"
+  },
+  {
+    "id": "work-opel-doctor-car-ch21",
+    "title": "欧宝“医生汽车”（Doctor's Car）",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-opel-doctor-car-ch21.md",
+    "sha256": "e7c9c445ae0f075e608aa421c9d7f273c27d01041c439dd4aa390f3691624dc8"
+  },
+  {
+    "id": "work-opel-tree-frog-ch21",
+    "title": "欧宝“树蛙”（Tree Frog）",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-opel-tree-frog-ch21.md",
+    "sha256": "a31e6132538f25d6b07b4521b3af00112fffda99dfa5c56c09a2017a1d8ceb81"
+  },
+  {
+    "id": "work-otte-rug-ch21",
+    "title": "儿童房小地毯",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-otte-rug-ch21.md",
+    "sha256": "349deac4280c7480783723c028b54df59e7412ec0cbf8735e099e534fe96cf70"
+  },
+  {
+    "id": "work-pechstein-poster-ch21",
+    "title": "《别在混乱中扼死新生的自由和你的兄弟，你的孩子会挨饿》",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-pechstein-poster-ch21.md",
+    "sha256": "d2e2fb2484cc1cd5ad6a633a3b7472498a28c31ae8fe6abe789b4dcdd683b3d1"
+  },
+  {
+    "id": "work-pelikan-merz-ads-ch21",
+    "title": "施维特斯为百利金所作广告设计",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-pelikan-merz-ads-ch21.md",
+    "sha256": "cfeee27417031b4dd97912b6cdcae1fbf6e3d888fd32ca0a0e2a03acfd41018d"
+  },
+  {
+    "id": "work-rasch-wallpaper-ch21",
+    "title": "拉施墙纸",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-rasch-wallpaper-ch21.md",
+    "sha256": "dcaafbb67af6aa7b261d11f0eec8ae8bbfc49fe428201b48e69cde864b3e7cba"
+  },
+  {
+    "id": "work-rumpler-tropfenwagen-ch21",
+    "title": "仑普勒“泪滴车”（Tropfen Auto）",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-rumpler-tropfenwagen-ch21.md",
+    "sha256": "f320c3a529482ce10c48fb55cec92fb7f1d00c835b0d9aefc24f3fc049ac9c2d"
+  },
+  {
+    "id": "work-schlichter-hanging-ch21",
+    "title": "施力希特的悬挂作品（第一国际达达展）",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-schlichter-hanging-ch21.md",
+    "sha256": "2728914e934063be1f612908774530f56d409289afe7521758265d34b0675ab2"
+  },
+  {
+    "id": "work-schmidt-exhibition-poster-ch21",
+    "title": "1923 年包豪斯展览海报",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-schmidt-exhibition-poster-ch21.md",
+    "sha256": "61b77c9c51f50d14df0b8c3f95db756a99df8ca82886b9c099013dc880fef263"
+  },
+  {
+    "id": "work-schwitters-collage-ch21",
+    "title": "施维特斯的废纸拼贴",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-schwitters-collage-ch21.md",
+    "sha256": "8f88849f437dcf6f5182077be89c1dd45d142eaa04bef519610870e45db70331"
+  },
+  {
+    "id": "work-sintrax-jug-ch21",
+    "title": "辛特拉（Sintrax）咖啡壶",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-sintrax-jug-ch21.md",
+    "sha256": "ea0e269576f34a2c58fc9223287728c4fcdbc2cdec3c44619abe93d5fa71d1a6"
+  },
+  {
+    "id": "work-sommerfeld-house-ch21",
+    "title": "萨默菲尔德别墅",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-sommerfeld-house-ch21.md",
+    "sha256": "11d76d20d9d02b0924e5bf1a654b16cee4f4f9b868b0b733705fb1533b8c3a8c"
+  },
+  {
+    "id": "work-stam-cantilever-chair-ch21",
+    "title": "斯坦的悬臂椅",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-stam-cantilever-chair-ch21.md",
+    "sha256": "1e4495a454f2e37f79012fd728a15013b58ac3eb9b2dd172c7a9e08870cc4d53"
+  },
+  {
+    "id": "work-tatlin-at-home-ch21",
+    "title": "《塔特林在家中》（Tatlin at Home，图21.03）",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-tatlin-at-home-ch21.md",
+    "sha256": "a437e502469cfba064506dd4294010cbfee3b5d2638742bbc9a224a92b86a047"
+  },
+  {
+    "id": "work-torten-housing-ch21",
+    "title": "托腾住宅（Törten housing）",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-torten-housing-ch21.md",
+    "sha256": "b5d072d151d25320358217417d10ffb525fba12ba18481d6deaec3710ba102bd"
+  },
+  {
+    "id": "work-tschichold-buecherkreis-covers-ch21",
+    "title": "图书行会封面系列",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-tschichold-buecherkreis-covers-ch21.md",
+    "sha256": "bd4160139eca4e15750900c0791f8fcf8f2ab50a0f951b1a39c43355224a1a85"
+  },
+  {
+    "id": "work-tschichold-phoebus-posters-ch21",
+    "title": "福玻斯皇宫影院海报系列",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-tschichold-phoebus-posters-ch21.md",
+    "sha256": "eb80e9911ad15c9396b571287723de5cbca3f869580f6ea2782c47ac2b6b5ce8"
+  },
+  {
+    "id": "work-urbino-service-ch21",
+    "title": "乌尔比诺（Urbino）釉瓷餐具",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-urbino-service-ch21.md",
+    "sha256": "faa72cd5931896b781020f8243dd5bbfb09044f23c4f254dcd66dffdd321b775"
+  },
+  {
+    "id": "work-veshch-cover-ch21",
+    "title": "《物象》封面",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-veshch-cover-ch21.md",
+    "sha256": "aaa205c1afb2c0eca87ee5a4f3170a1607681822996dbab37d366d6c3ebcf98d"
+  },
+  {
+    "id": "work-wagenfeld-lamp-ch21",
+    "title": "包豪斯台灯",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-wagenfeld-lamp-ch21.md",
+    "sha256": "25452c0c252bf8717c3ede1c1216d30ee3cafca69563479578fb1154d4af7453"
+  },
+  {
+    "id": "work-wagenfeld-schott-set-ch21",
+    "title": "华根菲尔德的肖特玻璃器皿",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-wagenfeld-schott-set-ch21.md",
+    "sha256": "f3bd84aec11c241f008762372acde938e2fa5858d8ec7e49f1354c53946fd82e"
+  },
+  {
+    "id": "work-wassily-chair-ch21",
+    "title": "瓦西里椅（Wassily）",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-wassily-chair-ch21.md",
+    "sha256": "979797315b5f4304a339b6302404d2a32fb3cfd5de72748ee9a56c3f348d1d30"
+  },
+  {
+    "id": "work-werbebau-bochum-catalogue-ch21",
+    "title": "波鸿矿业与铸铁制造协会目录",
+    "type": "work",
+    "doc_ids": [
+      "2026-design-history-ch21-weimar-germany"
+    ],
+    "path": "cards\\work\\work-werbebau-bochum-catalogue-ch21.md",
+    "sha256": "aa72edd3a060e73496590d535909c0958181d3f9c1071cd41b7f7874349278cc"
+  }
+]
