@@ -1,0 +1,42 @@
+[
+  {
+    "id": "S1",
+    "kind": "二手研究章节",
+    "title": "维克多·马格林：《世界设计史》第2卷：一战至二战，王树良等译，南京：江苏凤凰美术出版社，2020，第21章，053–096页",
+    "locator": "本地raw.md及blocks.jsonl；逐条印刷页码待补",
+    "url": "",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "S2",
+    "kind": "一手文献的数字转录译文",
+    "title": "Walter Gropius, Program of the State Bauhaus in Weimar (April 1919), German History in Documents and Images；网站注明转录本源自Hans Maria Wingler, Bauhaus, 1978, pp.31–33",
+    "url": "https://germanhistorydocs.org/en/weimar-germany-1918-1933/ghdi:document-4133",
+    "locator": "Source正文第1–5段",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "S3",
+    "kind": "机构研究网页",
+    "title": "Getty Research Institute, Principles and Curriculum",
+    "url": "https://www.getty.edu/research/exhibitions_events/exhibitions/bauhaus/new_artist/history/principles_curriculum/",
+    "locator": "课程说明正文及图版著录",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "S4",
+    "kind": "机构研究网页",
+    "title": "Bauhaus Kooperation, Preliminary course",
+    "url": "https://bauhauskooperation.de/en/knowledge/the-bauhaus/training/preliminary-course",
+    "locator": "三个课程分期条目",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "S5",
+    "kind": "机构研究网页",
+    "title": "Bauhaus-Archiv, Preliminary Course, Workshops and Bauhaus Diploma: What Made Training at the Bauhaus So Special?, 13 May 2025",
+    "url": "https://www.bauhaus.de/en/discover/article/preliminary-course-workshops-and-bauhaus-diploma/",
+    "locator": "课程结构及德绍转型正文",
+    "accessed": "2026-12-07"
+  }
+]

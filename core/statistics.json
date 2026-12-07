@@ -1,0 +1,17 @@
+{
+  "version": "v1.1-2026-12-07",
+  "knowledge_units": 33,
+  "entities": 28,
+  "relations": 33,
+  "source_documents": 5,
+  "source_categories": {
+    "二手研究章节": 1,
+    "一手文献数字转录译文": 1,
+    "机构研究网页": 3
+  },
+  "core_relation_status": "source_supported_pending_human",
+  "manual_reviews_completed": 0,
+  "ai_passage_reviews": 33,
+  "candidate_cards": 384,
+  "rejected_legacy_claims": 2
+}

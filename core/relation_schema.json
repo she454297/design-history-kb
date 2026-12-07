@@ -1,0 +1,194 @@
+{
+  "adopted": {
+    "domain": [
+      "institution"
+    ],
+    "range": [
+      "concept"
+    ]
+  },
+  "advocated": {
+    "domain": [
+      "publication"
+    ],
+    "range": [
+      "concept"
+    ]
+  },
+  "appointed": {
+    "domain": [
+      "person"
+    ],
+    "range": [
+      "person"
+    ]
+  },
+  "assisted_direction": {
+    "domain": [
+      "person"
+    ],
+    "range": [
+      "institution"
+    ]
+  },
+  "assisted_teaching": {
+    "domain": [
+      "person"
+    ],
+    "range": [
+      "course"
+    ]
+  },
+  "authored_by": {
+    "domain": [
+      "publication"
+    ],
+    "range": [
+      "person"
+    ]
+  },
+  "co_designed": {
+    "domain": [
+      "person"
+    ],
+    "range": [
+      "work"
+    ]
+  },
+  "co_taught": {
+    "domain": [
+      "person"
+    ],
+    "range": [
+      "course"
+    ]
+  },
+  "designed": {
+    "domain": [
+      "person"
+    ],
+    "range": [
+      "work"
+    ]
+  },
+  "directed": {
+    "domain": [
+      "person"
+    ],
+    "range": [
+      "institution"
+    ]
+  },
+  "ended_dual_system": {
+    "domain": [
+      "institution"
+    ],
+    "range": [
+      "concept"
+    ]
+  },
+  "form_master_of": {
+    "domain": [
+      "person"
+    ],
+    "range": [
+      "institution"
+    ]
+  },
+  "guided_design": {
+    "domain": [
+      "person"
+    ],
+    "range": [
+      "work"
+    ]
+  },
+  "industrial_training_goal": {
+    "domain": [
+      "institution"
+    ],
+    "range": [
+      "concept"
+    ]
+  },
+  "led_from_1928": {
+    "domain": [
+      "person"
+    ],
+    "range": [
+      "course"
+    ]
+  },
+  "precedes": {
+    "domain": [
+      "course"
+    ],
+    "range": [
+      "institution"
+    ]
+  },
+  "prepared_for": {
+    "domain": [
+      "course"
+    ],
+    "range": [
+      "institution"
+    ]
+  },
+  "proposed": {
+    "domain": [
+      "person"
+    ],
+    "range": [
+      "concept"
+    ]
+  },
+  "reoriented_workshops_to": {
+    "domain": [
+      "institution"
+    ],
+    "range": [
+      "concept"
+    ]
+  },
+  "succeeded_in_teaching": {
+    "domain": [
+      "person"
+    ],
+    "range": [
+      "person"
+    ]
+  },
+  "supplemented_teaching": {
+    "domain": [
+      "person"
+    ],
+    "range": [
+      "course"
+    ]
+  },
+  "taught": {
+    "domain": [
+      "person"
+    ],
+    "range": [
+      "course"
+    ]
+  },
+  "taught_at": {
+    "domain": [
+      "person"
+    ],
+    "range": [
+      "institution"
+    ]
+  },
+  "used_language_of": {
+    "domain": [
+      "work"
+    ],
+    "range": [
+      "person"
+    ]
+  }
+}

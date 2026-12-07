@@ -1,0 +1,142 @@
+[
+  {
+    "id": "bauhaus",
+    "label": "包豪斯",
+    "type": "institution"
+  },
+  {
+    "id": "gropius",
+    "label": "格罗皮乌斯",
+    "type": "person"
+  },
+  {
+    "id": "itten",
+    "label": "伊顿",
+    "type": "person"
+  },
+  {
+    "id": "moholy",
+    "label": "莫霍利·纳吉",
+    "type": "person"
+  },
+  {
+    "id": "albers",
+    "label": "阿尔伯斯／亚伯斯",
+    "type": "person"
+  },
+  {
+    "id": "muche",
+    "label": "穆赫",
+    "type": "person"
+  },
+  {
+    "id": "klee",
+    "label": "克利",
+    "type": "person"
+  },
+  {
+    "id": "kandinsky",
+    "label": "康定斯基",
+    "type": "person"
+  },
+  {
+    "id": "marcks",
+    "label": "马克斯",
+    "type": "person"
+  },
+  {
+    "id": "breuer",
+    "label": "布劳耶",
+    "type": "person"
+  },
+  {
+    "id": "stolzl",
+    "label": "斯托尔兹",
+    "type": "person"
+  },
+  {
+    "id": "bayer",
+    "label": "拜耳",
+    "type": "person"
+  },
+  {
+    "id": "brandt",
+    "label": "布兰德",
+    "type": "person"
+  },
+  {
+    "id": "jucker",
+    "label": "尤克尔",
+    "type": "person"
+  },
+  {
+    "id": "wagenfeld",
+    "label": "华根菲尔德",
+    "type": "person"
+  },
+  {
+    "id": "meyer",
+    "label": "汉斯·迈耶",
+    "type": "person"
+  },
+  {
+    "id": "prelim",
+    "label": "预备／基础课程",
+    "type": "course"
+  },
+  {
+    "id": "metal",
+    "label": "金属工作室",
+    "type": "institution"
+  },
+  {
+    "id": "furniture",
+    "label": "家具工作室",
+    "type": "institution"
+  },
+  {
+    "id": "weaving",
+    "label": "纺织工作室",
+    "type": "institution"
+  },
+  {
+    "id": "architecture",
+    "label": "建筑教学部门",
+    "type": "institution"
+  },
+  {
+    "id": "manifesto",
+    "label": "1919年建校纲领",
+    "type": "publication"
+  },
+  {
+    "id": "dual",
+    "label": "形式与工艺双导师制",
+    "type": "concept"
+  },
+  {
+    "id": "lab",
+    "label": "批量生产范本实验室",
+    "type": "concept"
+  },
+  {
+    "id": "lamp",
+    "label": "1924年合作台灯",
+    "type": "work"
+  },
+  {
+    "id": "vessel",
+    "label": "几何茶具等器物",
+    "type": "work"
+  },
+  {
+    "id": "specialist",
+    "label": "专业工作室",
+    "type": "institution"
+  },
+  {
+    "id": "guild",
+    "label": "艺术家与工匠共同体",
+    "type": "concept"
+  }
+]

@@ -1,0 +1,464 @@
+[
+  {
+    "id": "R001",
+    "subject": "gropius",
+    "predicate": "directed",
+    "object": "bauhaus",
+    "claim_id": "KU001",
+    "evidence": {
+      "source_id": "S1",
+      "locator": "S0059",
+      "source_sha256": "c4786c855f957b9eb1bceb41c3289e1c68276fe4cb76e2ec364f74932b5ea4da"
+    },
+    "context": null,
+    "status": "source_supported_pending_human"
+  },
+  {
+    "id": "R002",
+    "subject": "bauhaus",
+    "predicate": "adopted",
+    "object": "dual",
+    "claim_id": "KU002",
+    "evidence": {
+      "source_id": "S1",
+      "locator": "S0059",
+      "source_sha256": "c4786c855f957b9eb1bceb41c3289e1c68276fe4cb76e2ec364f74932b5ea4da"
+    },
+    "context": null,
+    "status": "source_supported_pending_human"
+  },
+  {
+    "id": "R003",
+    "subject": "itten",
+    "predicate": "taught",
+    "object": "prelim",
+    "claim_id": "KU003",
+    "evidence": {
+      "source_id": "S1",
+      "locator": "S0065",
+      "source_sha256": "943d83197e656b52f5123ef3ee26e1deeef2681c5d8cd244128c9fb2b464a1d4"
+    },
+    "context": null,
+    "status": "source_supported_pending_human"
+  },
+  {
+    "id": "R004",
+    "subject": "gropius",
+    "predicate": "appointed",
+    "object": "itten",
+    "claim_id": "KU004",
+    "evidence": {
+      "source_id": "S1",
+      "locator": "S0065",
+      "source_sha256": "943d83197e656b52f5123ef3ee26e1deeef2681c5d8cd244128c9fb2b464a1d4"
+    },
+    "context": null,
+    "status": "source_supported_pending_human"
+  },
+  {
+    "id": "R005",
+    "subject": "prelim",
+    "predicate": "prepared_for",
+    "object": "specialist",
+    "claim_id": "KU005",
+    "evidence": {
+      "source_id": "S1",
+      "locator": "S0065",
+      "source_sha256": "943d83197e656b52f5123ef3ee26e1deeef2681c5d8cd244128c9fb2b464a1d4"
+    },
+    "context": null,
+    "status": "source_supported_pending_human"
+  },
+  {
+    "id": "R006",
+    "subject": "muche",
+    "predicate": "assisted_teaching",
+    "object": "prelim",
+    "claim_id": "KU006",
+    "evidence": {
+      "source_id": "S1",
+      "locator": "S0072",
+      "source_sha256": "8637ad2438192f92e359e584e8eb0ff6ae598a3e58c54b00416b0869452e1a75"
+    },
+    "context": null,
+    "status": "source_supported_pending_human"
+  },
+  {
+    "id": "R007",
+    "subject": "klee",
+    "predicate": "supplemented_teaching",
+    "object": "prelim",
+    "claim_id": "KU007",
+    "evidence": {
+      "source_id": "S1",
+      "locator": "S0072",
+      "source_sha256": "8637ad2438192f92e359e584e8eb0ff6ae598a3e58c54b00416b0869452e1a75"
+    },
+    "context": null,
+    "status": "source_supported_pending_human"
+  },
+  {
+    "id": "R008",
+    "subject": "muche",
+    "predicate": "form_master_of",
+    "object": "weaving",
+    "claim_id": "KU008",
+    "evidence": {
+      "source_id": "S1",
+      "locator": "S0072",
+      "source_sha256": "8637ad2438192f92e359e584e8eb0ff6ae598a3e58c54b00416b0869452e1a75"
+    },
+    "context": null,
+    "status": "source_supported_pending_human"
+  },
+  {
+    "id": "R009",
+    "subject": "marcks",
+    "predicate": "taught_at",
+    "object": "bauhaus",
+    "claim_id": "KU009",
+    "evidence": {
+      "source_id": "S1",
+      "locator": "S0071",
+      "source_sha256": "b6cbb4827237c9640803e51d86d926c7f283accc6bd8083665cd9104905a4599"
+    },
+    "context": null,
+    "status": "source_supported_pending_human"
+  },
+  {
+    "id": "R010",
+    "subject": "moholy",
+    "predicate": "succeeded_in_teaching",
+    "object": "itten",
+    "claim_id": "KU010",
+    "evidence": {
+      "source_id": "S1",
+      "locator": "S0076",
+      "source_sha256": "11e51b4d3da8c43f2a66ce2d48a6dc2118f7d3b7ccc93a97baaeab8da3674923"
+    },
+    "context": null,
+    "status": "source_supported_pending_human"
+  },
+  {
+    "id": "R011",
+    "subject": "moholy",
+    "predicate": "taught",
+    "object": "prelim",
+    "claim_id": "KU011",
+    "evidence": {
+      "source_id": "S1",
+      "locator": "S0077",
+      "source_sha256": "3af1270063382d48c25be517fba3acfec9c1d75c5392de33666872e115fc5c32"
+    },
+    "context": null,
+    "status": "source_supported_pending_human"
+  },
+  {
+    "id": "R012",
+    "subject": "moholy",
+    "predicate": "form_master_of",
+    "object": "metal",
+    "claim_id": "KU012",
+    "evidence": {
+      "source_id": "S1",
+      "locator": "S0077",
+      "source_sha256": "3af1270063382d48c25be517fba3acfec9c1d75c5392de33666872e115fc5c32"
+    },
+    "context": null,
+    "status": "source_supported_pending_human"
+  },
+  {
+    "id": "R013",
+    "subject": "brandt",
+    "predicate": "designed",
+    "object": "vessel",
+    "claim_id": "KU013",
+    "evidence": {
+      "source_id": "S1",
+      "locator": "S0077",
+      "source_sha256": "3af1270063382d48c25be517fba3acfec9c1d75c5392de33666872e115fc5c32"
+    },
+    "context": null,
+    "status": "source_supported_pending_human"
+  },
+  {
+    "id": "R014",
+    "subject": "moholy",
+    "predicate": "guided_design",
+    "object": "vessel",
+    "claim_id": "KU014",
+    "evidence": {
+      "source_id": "S1",
+      "locator": "S0077",
+      "source_sha256": "3af1270063382d48c25be517fba3acfec9c1d75c5392de33666872e115fc5c32"
+    },
+    "context": null,
+    "status": "source_supported_pending_human"
+  },
+  {
+    "id": "R015",
+    "subject": "jucker",
+    "predicate": "co_designed",
+    "object": "lamp",
+    "claim_id": "KU015",
+    "evidence": {
+      "source_id": "S1",
+      "locator": "S0078",
+      "source_sha256": "696ef5f7ac49055a9cf85f7a5ce0392fbe1e48b03a1ba8a85f76e58787596154"
+    },
+    "context": null,
+    "status": "source_supported_pending_human"
+  },
+  {
+    "id": "R016",
+    "subject": "wagenfeld",
+    "predicate": "co_designed",
+    "object": "lamp",
+    "claim_id": "KU016",
+    "evidence": {
+      "source_id": "S1",
+      "locator": "S0078",
+      "source_sha256": "696ef5f7ac49055a9cf85f7a5ce0392fbe1e48b03a1ba8a85f76e58787596154"
+    },
+    "context": null,
+    "status": "source_supported_pending_human"
+  },
+  {
+    "id": "R017",
+    "subject": "lamp",
+    "predicate": "used_language_of",
+    "object": "moholy",
+    "claim_id": "KU017",
+    "evidence": {
+      "source_id": "S1",
+      "locator": "S0078",
+      "source_sha256": "696ef5f7ac49055a9cf85f7a5ce0392fbe1e48b03a1ba8a85f76e58787596154"
+    },
+    "context": null,
+    "status": "source_supported_pending_human"
+  },
+  {
+    "id": "R018",
+    "subject": "gropius",
+    "predicate": "proposed",
+    "object": "lab",
+    "claim_id": "KU018",
+    "evidence": {
+      "source_id": "S1",
+      "locator": "S0125",
+      "source_sha256": "c7be2ada2f32307c42c1d4cce0fedb319af5130948b4d8339d931727adf2cf71"
+    },
+    "context": null,
+    "status": "source_supported_pending_human"
+  },
+  {
+    "id": "R019",
+    "subject": "bauhaus",
+    "predicate": "reoriented_workshops_to",
+    "object": "lab",
+    "claim_id": "KU019",
+    "evidence": {
+      "source_id": "S1",
+      "locator": "S0125",
+      "source_sha256": "c7be2ada2f32307c42c1d4cce0fedb319af5130948b4d8339d931727adf2cf71"
+    },
+    "context": null,
+    "status": "source_supported_pending_human"
+  },
+  {
+    "id": "R020",
+    "subject": "breuer",
+    "predicate": "directed",
+    "object": "furniture",
+    "claim_id": "KU020",
+    "evidence": {
+      "source_id": "S1",
+      "locator": "S0126",
+      "source_sha256": "482717e89e1562b7f4aacaec1e6bdac3b4d85d448ce6d698409c1597600ce0c1"
+    },
+    "context": null,
+    "status": "source_supported_pending_human"
+  },
+  {
+    "id": "R021",
+    "subject": "stolzl",
+    "predicate": "assisted_direction",
+    "object": "weaving",
+    "claim_id": "KU021",
+    "evidence": {
+      "source_id": "S1",
+      "locator": "S0126",
+      "source_sha256": "482717e89e1562b7f4aacaec1e6bdac3b4d85d448ce6d698409c1597600ce0c1"
+    },
+    "context": null,
+    "status": "source_supported_pending_human"
+  },
+  {
+    "id": "R022",
+    "subject": "bayer",
+    "predicate": "taught_at",
+    "object": "bauhaus",
+    "claim_id": "KU022",
+    "evidence": {
+      "source_id": "S1",
+      "locator": "S0126",
+      "source_sha256": "482717e89e1562b7f4aacaec1e6bdac3b4d85d448ce6d698409c1597600ce0c1"
+    },
+    "context": null,
+    "status": "source_supported_pending_human"
+  },
+  {
+    "id": "R023",
+    "subject": "albers",
+    "predicate": "co_taught",
+    "object": "prelim",
+    "claim_id": "KU023",
+    "evidence": {
+      "source_id": "S1",
+      "locator": "S0126",
+      "source_sha256": "482717e89e1562b7f4aacaec1e6bdac3b4d85d448ce6d698409c1597600ce0c1"
+    },
+    "context": null,
+    "status": "source_supported_pending_human"
+  },
+  {
+    "id": "R024",
+    "subject": "moholy",
+    "predicate": "co_taught",
+    "object": "prelim",
+    "claim_id": "KU024",
+    "evidence": {
+      "source_id": "S1",
+      "locator": "S0126",
+      "source_sha256": "482717e89e1562b7f4aacaec1e6bdac3b4d85d448ce6d698409c1597600ce0c1"
+    },
+    "context": null,
+    "status": "source_supported_pending_human"
+  },
+  {
+    "id": "R025",
+    "subject": "meyer",
+    "predicate": "directed",
+    "object": "architecture",
+    "claim_id": "KU025",
+    "evidence": {
+      "source_id": "S1",
+      "locator": "S0126",
+      "source_sha256": "482717e89e1562b7f4aacaec1e6bdac3b4d85d448ce6d698409c1597600ce0c1"
+    },
+    "context": null,
+    "status": "source_supported_pending_human"
+  },
+  {
+    "id": "R026",
+    "subject": "gropius",
+    "predicate": "appointed",
+    "object": "meyer",
+    "claim_id": "KU026",
+    "evidence": {
+      "source_id": "S1",
+      "locator": "S0126",
+      "source_sha256": "482717e89e1562b7f4aacaec1e6bdac3b4d85d448ce6d698409c1597600ce0c1"
+    },
+    "context": null,
+    "status": "source_supported_pending_human"
+  },
+  {
+    "id": "R027",
+    "subject": "manifesto",
+    "predicate": "authored_by",
+    "object": "gropius",
+    "claim_id": "KU027",
+    "evidence": {
+      "source_id": "S2",
+      "locator": "标题、署名及原始德文出处",
+      "source_sha256": null
+    },
+    "context": null,
+    "status": "source_supported_pending_human"
+  },
+  {
+    "id": "R028",
+    "subject": "manifesto",
+    "predicate": "advocated",
+    "object": "guild",
+    "claim_id": "KU028",
+    "evidence": {
+      "source_id": "S2",
+      "locator": "Source第4–5段",
+      "source_sha256": null
+    },
+    "context": null,
+    "status": "source_supported_pending_human"
+  },
+  {
+    "id": "R029",
+    "subject": "prelim",
+    "predicate": "precedes",
+    "object": "architecture",
+    "claim_id": "KU029",
+    "evidence": {
+      "source_id": "S3",
+      "locator": "课程图说明及正文第1、5–7段",
+      "source_sha256": null
+    },
+    "context": "课程图的规范结构；不代表1919年已开设建筑专业",
+    "status": "source_supported_pending_human"
+  },
+  {
+    "id": "R030",
+    "subject": "kandinsky",
+    "predicate": "supplemented_teaching",
+    "object": "prelim",
+    "claim_id": "KU030",
+    "evidence": {
+      "source_id": "S3",
+      "locator": "正文第2段",
+      "source_sha256": null
+    },
+    "context": null,
+    "status": "source_supported_pending_human"
+  },
+  {
+    "id": "R031",
+    "subject": "albers",
+    "predicate": "led_from_1928",
+    "object": "prelim",
+    "claim_id": "KU031",
+    "evidence": {
+      "source_id": "S4",
+      "locator": "1928–1933课程条目",
+      "source_sha256": null
+    },
+    "context": "终点年份有来源差异，未写入该关系",
+    "status": "source_supported_pending_human"
+  },
+  {
+    "id": "R032",
+    "subject": "bauhaus",
+    "predicate": "ended_dual_system",
+    "object": "dual",
+    "claim_id": "KU032",
+    "evidence": {
+      "source_id": "S5",
+      "locator": "This division was abandoned段落",
+      "source_sha256": null
+    },
+    "context": null,
+    "status": "source_supported_pending_human"
+  },
+  {
+    "id": "R033",
+    "subject": "bauhaus",
+    "predicate": "industrial_training_goal",
+    "object": "lab",
+    "claim_id": "KU033",
+    "evidence": {
+      "source_id": "S5",
+      "locator": "Training at the Bauhaus Dessau段落",
+      "source_sha256": null
+    },
+    "context": null,
+    "status": "source_supported_pending_human"
+  }
+]

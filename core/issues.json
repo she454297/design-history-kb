@@ -1,0 +1,32 @@
+[
+  {
+    "id": "I1",
+    "kind": "legacy_unsupported",
+    "card": "idea-workshop-tension-ch21",
+    "claim": "紧张逼出观念与手艺协商",
+    "decision": "核心断言剔除该因果判断；保留来源所述背景差异，不声称已修改原库"
+  },
+  {
+    "id": "I2",
+    "kind": "legacy_unsupported",
+    "card": "idea-bauhaus-lab-mass-production-ch21",
+    "claim": "可批量、可组合、可负担",
+    "decision": "核心断言仅保留范本实验室，不以住宅目标代证三项属性"
+  },
+  {
+    "id": "I3",
+    "kind": "source_disagreement",
+    "topic": "预备课程学制",
+    "S3": "half-year",
+    "S5": "one-year",
+    "decision": "保留不同记载，需按时期与课程范围查校规；不生成统一时长事实"
+  },
+  {
+    "id": "I4",
+    "kind": "source_disagreement",
+    "topic": "阿尔伯斯负责课程的终点",
+    "S4": "1933",
+    "S5": "1932",
+    "decision": "起点1928可并存支持，终点分别保留；不以学校存续年份代替任职年份"
+  }
+]

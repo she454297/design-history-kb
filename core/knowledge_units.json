@@ -1,0 +1,600 @@
+[
+  {
+    "id": "KU001",
+    "statement": "格罗皮乌斯1919年担任魏玛包豪斯校长。",
+    "subject": "gropius",
+    "predicate": "directed",
+    "object": "bauhaus",
+    "context": null,
+    "evidence": [
+      {
+        "source_id": "S1",
+        "locator": "S0059",
+        "source_sha256": "c4786c855f957b9eb1bceb41c3289e1c68276fe4cb76e2ec364f74932b5ea4da"
+      }
+    ],
+    "review_method": "AI-assisted passage comparison",
+    "review_status": "source_supported_pending_human",
+    "confidence": "source-bounded"
+  },
+  {
+    "id": "KU002",
+    "statement": "魏玛包豪斯各工作室配置形式导师和工艺导师。",
+    "subject": "bauhaus",
+    "predicate": "adopted",
+    "object": "dual",
+    "context": null,
+    "evidence": [
+      {
+        "source_id": "S1",
+        "locator": "S0059",
+        "source_sha256": "c4786c855f957b9eb1bceb41c3289e1c68276fe4cb76e2ec364f74932b5ea4da"
+      }
+    ],
+    "review_method": "AI-assisted passage comparison",
+    "review_status": "source_supported_pending_human",
+    "confidence": "source-bounded"
+  },
+  {
+    "id": "KU003",
+    "statement": "伊顿受聘教授基础课程。",
+    "subject": "itten",
+    "predicate": "taught",
+    "object": "prelim",
+    "context": null,
+    "evidence": [
+      {
+        "source_id": "S1",
+        "locator": "S0065",
+        "source_sha256": "943d83197e656b52f5123ef3ee26e1deeef2681c5d8cd244128c9fb2b464a1d4"
+      }
+    ],
+    "review_method": "AI-assisted passage comparison",
+    "review_status": "source_supported_pending_human",
+    "confidence": "source-bounded"
+  },
+  {
+    "id": "KU004",
+    "statement": "格罗皮乌斯聘请伊顿承担基础课程。",
+    "subject": "gropius",
+    "predicate": "appointed",
+    "object": "itten",
+    "context": null,
+    "evidence": [
+      {
+        "source_id": "S1",
+        "locator": "S0065",
+        "source_sha256": "943d83197e656b52f5123ef3ee26e1deeef2681c5d8cd244128c9fb2b464a1d4"
+      }
+    ],
+    "review_method": "AI-assisted passage comparison",
+    "review_status": "source_supported_pending_human",
+    "confidence": "source-bounded"
+  },
+  {
+    "id": "KU005",
+    "statement": "基础课程为进入专业工作室打下基础。",
+    "subject": "prelim",
+    "predicate": "prepared_for",
+    "object": "specialist",
+    "context": null,
+    "evidence": [
+      {
+        "source_id": "S1",
+        "locator": "S0065",
+        "source_sha256": "943d83197e656b52f5123ef3ee26e1deeef2681c5d8cd244128c9fb2b464a1d4"
+      }
+    ],
+    "review_method": "AI-assisted passage comparison",
+    "review_status": "source_supported_pending_human",
+    "confidence": "source-bounded"
+  },
+  {
+    "id": "KU006",
+    "statement": "穆赫协助伊顿教授基础课。",
+    "subject": "muche",
+    "predicate": "assisted_teaching",
+    "object": "prelim",
+    "context": null,
+    "evidence": [
+      {
+        "source_id": "S1",
+        "locator": "S0072",
+        "source_sha256": "8637ad2438192f92e359e584e8eb0ff6ae598a3e58c54b00416b0869452e1a75"
+      }
+    ],
+    "review_method": "AI-assisted passage comparison",
+    "review_status": "source_supported_pending_human",
+    "confidence": "source-bounded"
+  },
+  {
+    "id": "KU007",
+    "statement": "克利的基础设计教学补充伊顿基础课程。",
+    "subject": "klee",
+    "predicate": "supplemented_teaching",
+    "object": "prelim",
+    "context": null,
+    "evidence": [
+      {
+        "source_id": "S1",
+        "locator": "S0072",
+        "source_sha256": "8637ad2438192f92e359e584e8eb0ff6ae598a3e58c54b00416b0869452e1a75"
+      }
+    ],
+    "review_method": "AI-assisted passage comparison",
+    "review_status": "source_supported_pending_human",
+    "confidence": "source-bounded"
+  },
+  {
+    "id": "KU008",
+    "statement": "穆赫任编织工作室形式导师。",
+    "subject": "muche",
+    "predicate": "form_master_of",
+    "object": "weaving",
+    "context": null,
+    "evidence": [
+      {
+        "source_id": "S1",
+        "locator": "S0072",
+        "source_sha256": "8637ad2438192f92e359e584e8eb0ff6ae598a3e58c54b00416b0869452e1a75"
+      }
+    ],
+    "review_method": "AI-assisted passage comparison",
+    "review_status": "source_supported_pending_human",
+    "confidence": "source-bounded"
+  },
+  {
+    "id": "KU009",
+    "statement": "马克斯在包豪斯指导学生陶器制作。",
+    "subject": "marcks",
+    "predicate": "taught_at",
+    "object": "bauhaus",
+    "context": null,
+    "evidence": [
+      {
+        "source_id": "S1",
+        "locator": "S0071",
+        "source_sha256": "b6cbb4827237c9640803e51d86d926c7f283accc6bd8083665cd9104905a4599"
+      }
+    ],
+    "review_method": "AI-assisted passage comparison",
+    "review_status": "source_supported_pending_human",
+    "confidence": "source-bounded"
+  },
+  {
+    "id": "KU010",
+    "statement": "1923年莫霍利·纳吉接替伊顿的教学岗位。",
+    "subject": "moholy",
+    "predicate": "succeeded_in_teaching",
+    "object": "itten",
+    "context": null,
+    "evidence": [
+      {
+        "source_id": "S1",
+        "locator": "S0076",
+        "source_sha256": "11e51b4d3da8c43f2a66ce2d48a6dc2118f7d3b7ccc93a97baaeab8da3674923"
+      }
+    ],
+    "review_method": "AI-assisted passage comparison",
+    "review_status": "source_supported_pending_human",
+    "confidence": "source-bounded"
+  },
+  {
+    "id": "KU011",
+    "statement": "莫霍利·纳吉接管基础课程。",
+    "subject": "moholy",
+    "predicate": "taught",
+    "object": "prelim",
+    "context": null,
+    "evidence": [
+      {
+        "source_id": "S1",
+        "locator": "S0077",
+        "source_sha256": "3af1270063382d48c25be517fba3acfec9c1d75c5392de33666872e115fc5c32"
+      }
+    ],
+    "review_method": "AI-assisted passage comparison",
+    "review_status": "source_supported_pending_human",
+    "confidence": "source-bounded"
+  },
+  {
+    "id": "KU012",
+    "statement": "莫霍利·纳吉任金属工作室形式导师。",
+    "subject": "moholy",
+    "predicate": "form_master_of",
+    "object": "metal",
+    "context": null,
+    "evidence": [
+      {
+        "source_id": "S1",
+        "locator": "S0077",
+        "source_sha256": "3af1270063382d48c25be517fba3acfec9c1d75c5392de33666872e115fc5c32"
+      }
+    ],
+    "review_method": "AI-assisted passage comparison",
+    "review_status": "source_supported_pending_human",
+    "confidence": "source-bounded"
+  },
+  {
+    "id": "KU013",
+    "statement": "布兰德参与设计以圆环、半球等几何形体构成的茶壶等器物。",
+    "subject": "brandt",
+    "predicate": "designed",
+    "object": "vessel",
+    "context": null,
+    "evidence": [
+      {
+        "source_id": "S1",
+        "locator": "S0077",
+        "source_sha256": "3af1270063382d48c25be517fba3acfec9c1d75c5392de33666872e115fc5c32"
+      }
+    ],
+    "review_method": "AI-assisted passage comparison",
+    "review_status": "source_supported_pending_human",
+    "confidence": "source-bounded"
+  },
+  {
+    "id": "KU014",
+    "statement": "莫霍利·纳吉的几何语言和教学关联于金属工作室器物设计。",
+    "subject": "moholy",
+    "predicate": "guided_design",
+    "object": "vessel",
+    "context": null,
+    "evidence": [
+      {
+        "source_id": "S1",
+        "locator": "S0077",
+        "source_sha256": "3af1270063382d48c25be517fba3acfec9c1d75c5392de33666872e115fc5c32"
+      }
+    ],
+    "review_method": "AI-assisted passage comparison",
+    "review_status": "source_supported_pending_human",
+    "confidence": "source-bounded"
+  },
+  {
+    "id": "KU015",
+    "statement": "尤克尔与华根菲尔德合作设计台灯。",
+    "subject": "jucker",
+    "predicate": "co_designed",
+    "object": "lamp",
+    "context": null,
+    "evidence": [
+      {
+        "source_id": "S1",
+        "locator": "S0078",
+        "source_sha256": "696ef5f7ac49055a9cf85f7a5ce0392fbe1e48b03a1ba8a85f76e58787596154"
+      }
+    ],
+    "review_method": "AI-assisted passage comparison",
+    "review_status": "source_supported_pending_human",
+    "confidence": "source-bounded"
+  },
+  {
+    "id": "KU016",
+    "statement": "华根菲尔德与尤克尔合作设计台灯。",
+    "subject": "wagenfeld",
+    "predicate": "co_designed",
+    "object": "lamp",
+    "context": null,
+    "evidence": [
+      {
+        "source_id": "S1",
+        "locator": "S0078",
+        "source_sha256": "696ef5f7ac49055a9cf85f7a5ce0392fbe1e48b03a1ba8a85f76e58787596154"
+      }
+    ],
+    "review_method": "AI-assisted passage comparison",
+    "review_status": "source_supported_pending_human",
+    "confidence": "source-bounded"
+  },
+  {
+    "id": "KU017",
+    "statement": "该台灯采用莫霍利在金属器物中使用的几何设计语言。",
+    "subject": "lamp",
+    "predicate": "used_language_of",
+    "object": "moholy",
+    "context": null,
+    "evidence": [
+      {
+        "source_id": "S1",
+        "locator": "S0078",
+        "source_sha256": "696ef5f7ac49055a9cf85f7a5ce0392fbe1e48b03a1ba8a85f76e58787596154"
+      }
+    ],
+    "review_method": "AI-assisted passage comparison",
+    "review_status": "source_supported_pending_human",
+    "confidence": "source-bounded"
+  },
+  {
+    "id": "KU018",
+    "statement": "格罗皮乌斯1926年将工作室界定为为批量生产创造范本的实验室。",
+    "subject": "gropius",
+    "predicate": "proposed",
+    "object": "lab",
+    "context": null,
+    "evidence": [
+      {
+        "source_id": "S1",
+        "locator": "S0125",
+        "source_sha256": "c7be2ada2f32307c42c1d4cce0fedb319af5130948b4d8339d931727adf2cf71"
+      }
+    ],
+    "review_method": "AI-assisted passage comparison",
+    "review_status": "source_supported_pending_human",
+    "confidence": "source-bounded"
+  },
+  {
+    "id": "KU019",
+    "statement": "本章将德绍工作室的任务与工业产品范本开发联系起来。",
+    "subject": "bauhaus",
+    "predicate": "reoriented_workshops_to",
+    "object": "lab",
+    "context": null,
+    "evidence": [
+      {
+        "source_id": "S1",
+        "locator": "S0125",
+        "source_sha256": "c7be2ada2f32307c42c1d4cce0fedb319af5130948b4d8339d931727adf2cf71"
+      }
+    ],
+    "review_method": "AI-assisted passage comparison",
+    "review_status": "source_supported_pending_human",
+    "confidence": "source-bounded"
+  },
+  {
+    "id": "KU020",
+    "statement": "德绍时期布劳耶主持家具工作室。",
+    "subject": "breuer",
+    "predicate": "directed",
+    "object": "furniture",
+    "context": null,
+    "evidence": [
+      {
+        "source_id": "S1",
+        "locator": "S0126",
+        "source_sha256": "482717e89e1562b7f4aacaec1e6bdac3b4d85d448ce6d698409c1597600ce0c1"
+      }
+    ],
+    "review_method": "AI-assisted passage comparison",
+    "review_status": "source_supported_pending_human",
+    "confidence": "source-bounded"
+  },
+  {
+    "id": "KU021",
+    "statement": "斯托尔兹协助穆赫管理纺织工作室。",
+    "subject": "stolzl",
+    "predicate": "assisted_direction",
+    "object": "weaving",
+    "context": null,
+    "evidence": [
+      {
+        "source_id": "S1",
+        "locator": "S0126",
+        "source_sha256": "482717e89e1562b7f4aacaec1e6bdac3b4d85d448ce6d698409c1597600ce0c1"
+      }
+    ],
+    "review_method": "AI-assisted passage comparison",
+    "review_status": "source_supported_pending_human",
+    "confidence": "source-bounded"
+  },
+  {
+    "id": "KU022",
+    "statement": "拜耳在包豪斯将相关工作室重心转向广告、展示与印刷。",
+    "subject": "bayer",
+    "predicate": "taught_at",
+    "object": "bauhaus",
+    "context": null,
+    "evidence": [
+      {
+        "source_id": "S1",
+        "locator": "S0126",
+        "source_sha256": "482717e89e1562b7f4aacaec1e6bdac3b4d85d448ce6d698409c1597600ce0c1"
+      }
+    ],
+    "review_method": "AI-assisted passage comparison",
+    "review_status": "source_supported_pending_human",
+    "confidence": "source-bounded"
+  },
+  {
+    "id": "KU023",
+    "statement": "德绍时期阿尔伯斯与莫霍利共同承担基础课程。",
+    "subject": "albers",
+    "predicate": "co_taught",
+    "object": "prelim",
+    "context": null,
+    "evidence": [
+      {
+        "source_id": "S1",
+        "locator": "S0126",
+        "source_sha256": "482717e89e1562b7f4aacaec1e6bdac3b4d85d448ce6d698409c1597600ce0c1"
+      }
+    ],
+    "review_method": "AI-assisted passage comparison",
+    "review_status": "source_supported_pending_human",
+    "confidence": "source-bounded"
+  },
+  {
+    "id": "KU024",
+    "statement": "德绍时期莫霍利与阿尔伯斯共同承担基础课程。",
+    "subject": "moholy",
+    "predicate": "co_taught",
+    "object": "prelim",
+    "context": null,
+    "evidence": [
+      {
+        "source_id": "S1",
+        "locator": "S0126",
+        "source_sha256": "482717e89e1562b7f4aacaec1e6bdac3b4d85d448ce6d698409c1597600ce0c1"
+      }
+    ],
+    "review_method": "AI-assisted passage comparison",
+    "review_status": "source_supported_pending_human",
+    "confidence": "source-bounded"
+  },
+  {
+    "id": "KU025",
+    "statement": "格罗皮乌斯1927年聘请汉斯·迈耶领导新建建筑教学部门。",
+    "subject": "meyer",
+    "predicate": "directed",
+    "object": "architecture",
+    "context": null,
+    "evidence": [
+      {
+        "source_id": "S1",
+        "locator": "S0126",
+        "source_sha256": "482717e89e1562b7f4aacaec1e6bdac3b4d85d448ce6d698409c1597600ce0c1"
+      }
+    ],
+    "review_method": "AI-assisted passage comparison",
+    "review_status": "source_supported_pending_human",
+    "confidence": "source-bounded"
+  },
+  {
+    "id": "KU026",
+    "statement": "格罗皮乌斯聘请汉斯·迈耶承担建筑教学领导工作。",
+    "subject": "gropius",
+    "predicate": "appointed",
+    "object": "meyer",
+    "context": null,
+    "evidence": [
+      {
+        "source_id": "S1",
+        "locator": "S0126",
+        "source_sha256": "482717e89e1562b7f4aacaec1e6bdac3b4d85d448ce6d698409c1597600ce0c1"
+      }
+    ],
+    "review_method": "AI-assisted passage comparison",
+    "review_status": "source_supported_pending_human",
+    "confidence": "source-bounded"
+  },
+  {
+    "id": "KU027",
+    "statement": "1919年建校纲领署名格罗皮乌斯。",
+    "subject": "manifesto",
+    "predicate": "authored_by",
+    "object": "gropius",
+    "context": null,
+    "evidence": [
+      {
+        "source_id": "S2",
+        "locator": "标题、署名及原始德文出处",
+        "source_sha256": null
+      }
+    ],
+    "review_method": "AI-assisted passage comparison",
+    "review_status": "source_supported_pending_human",
+    "confidence": "source-bounded"
+  },
+  {
+    "id": "KU028",
+    "statement": "1919年纲领倡导消除艺术家与工匠等级隔阂的新工匠共同体。",
+    "subject": "manifesto",
+    "predicate": "advocated",
+    "object": "guild",
+    "context": null,
+    "evidence": [
+      {
+        "source_id": "S2",
+        "locator": "Source第4–5段",
+        "source_sha256": null
+      }
+    ],
+    "review_method": "AI-assisted passage comparison",
+    "review_status": "source_supported_pending_human",
+    "confidence": "source-bounded"
+  },
+  {
+    "id": "KU029",
+    "statement": "课程图将基础课置于进入更专门教学的外圈，建筑位于中心。",
+    "subject": "prelim",
+    "predicate": "precedes",
+    "object": "architecture",
+    "context": "课程图的规范结构；不代表1919年已开设建筑专业",
+    "evidence": [
+      {
+        "source_id": "S3",
+        "locator": "课程图说明及正文第1、5–7段",
+        "source_sha256": null
+      }
+    ],
+    "review_method": "AI-assisted passage comparison",
+    "review_status": "source_supported_pending_human",
+    "confidence": "source-bounded"
+  },
+  {
+    "id": "KU030",
+    "statement": "康定斯基的专门理论教学补充基础课。",
+    "subject": "kandinsky",
+    "predicate": "supplemented_teaching",
+    "object": "prelim",
+    "context": null,
+    "evidence": [
+      {
+        "source_id": "S3",
+        "locator": "正文第2段",
+        "source_sha256": null
+      }
+    ],
+    "review_method": "AI-assisted passage comparison",
+    "review_status": "source_supported_pending_human",
+    "confidence": "source-bounded"
+  },
+  {
+    "id": "KU031",
+    "statement": "机构资料均将1928年标为阿尔伯斯独立负责基础课的起点。",
+    "subject": "albers",
+    "predicate": "led_from_1928",
+    "object": "prelim",
+    "context": "终点年份有来源差异，未写入该关系",
+    "evidence": [
+      {
+        "source_id": "S4",
+        "locator": "1928–1933课程条目",
+        "source_sha256": null
+      },
+      {
+        "source_id": "S5",
+        "locator": "正文基础课程段落，1928–1932表述"
+      }
+    ],
+    "review_method": "AI-assisted passage comparison",
+    "review_status": "source_supported_pending_human",
+    "confidence": "source-bounded"
+  },
+  {
+    "id": "KU032",
+    "statement": "馆方说明双导师分工在1925年迁往德绍后被放弃。",
+    "subject": "bauhaus",
+    "predicate": "ended_dual_system",
+    "object": "dual",
+    "context": null,
+    "evidence": [
+      {
+        "source_id": "S5",
+        "locator": "This division was abandoned段落",
+        "source_sha256": null
+      }
+    ],
+    "review_method": "AI-assisted passage comparison",
+    "review_status": "source_supported_pending_human",
+    "confidence": "source-bounded"
+  },
+  {
+    "id": "KU033",
+    "statement": "德绍教学强调实际实验以及工业和商业的模型与原型开发。",
+    "subject": "bauhaus",
+    "predicate": "industrial_training_goal",
+    "object": "lab",
+    "context": null,
+    "evidence": [
+      {
+        "source_id": "S5",
+        "locator": "Training at the Bauhaus Dessau段落",
+        "source_sha256": null
+      }
+    ],
+    "review_method": "AI-assisted passage comparison",
+    "review_status": "source_supported_pending_human",
+    "confidence": "source-bounded"
+  }
+]
